@@ -1,10 +1,10 @@
 # Masterprompt — Qweon routeplanning
 
-Stand: 24 september 2026. Lees dit vóór elke Qweon-taak. Het gaat voor op oudere documenten: `docs/go-live.md`, `DESIGN.md` en `deployment/fleetbase/*` gaan nog uit van Fleetbase en zijn op die punten verouderd.
+Stand: 24 september 2026, bijgewerkt op 15 december 2026. Lees dit vóór elke Qweon-taak. Het gaat voor op `DESIGN.md` en de andere documenten in `docs/`.
 
 ## 1. Opdracht
 
-Je bouwt Qweon als eigen routeplanningsproduct, volledig in eigendom en zonder Fleetbase. De klant verkoopt Qweon door aan transportbedrijven met ongeveer 6–10 bestelbusjes. Qweon bestaat uit:
+Je bouwt Qweon als eigen routeplanningsproduct, volledig in eigendom. De klant verkoopt Qweon door aan transportbedrijven met ongeveer 6–10 bestelbusjes. Qweon bestaat uit:
 
 - een **plannerwerkplek** in de browser;
 - een **chauffeursapp** (eerst Android);
@@ -16,9 +16,8 @@ Het gaat alleen om routeplanning en wat daarbij hoort. Offertes, facturatie, cha
 
 ## 2. Waarom deze koers
 
-- Fleetbase, FleetOps en Navigator vallen onder AGPL-3.0. Doorverkopen kan dan alleen met gedeelde broncode of een betaalde licentie. De keuze is gevallen op eigen code.
-- `legacy/` was nooit een echte app en wordt niet gebruikt.
-- Eerder eigen werk van Klarifai levert patronen voor stack, toegang en tests (§3.2). De **11 corpus-repos** dienen als naslag.
+- Qweon is eigen code onder de MIT-licentie, zodat de klant het vrij kan doorverkopen. Code of afhankelijkheden met een copyleftlicentie komen er niet in (§8).
+- Eerder eigen werk van Klarifai levert patronen voor stack, toegang en tests (§3.2). De corpus-repos in §3.3 dienen als naslag.
 - Qweon zelf levert het productgedrag, de identiteit en de eigen plan- en importlogica.
 
 ## 3. Bronnen en rangorde
@@ -26,21 +25,17 @@ Het gaat alleen om routeplanning en wat daarbij hoort. Offertes, facturatie, cha
 | #   | Bron                                                                                                | Rol                                                       | Regels                                                                                                                        |
 | --- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | 1   | Dit bestand                                                                                         | Koers en regels                                           | Gaat voor.                                                                                                                    |
-| 2   | Qweon: `docs/acceptatie.md` en `DESIGN.md` (secties Kleur, Typografie, Stops en import, Opdrachten) | Gewenst gedrag en identiteit                              | Fleetbase-verwijzingen vervallen.                                                                                             |
-| 3   | Eigen Qweon-code (zie §3.1)                                                                         | Plan-, import- en uitvoeringslogica                       | Van ons: porten mag. Neem alleen onze logica over, niet de Fleetbase-modellen die erin worden aangeroepen.                    |
+| 2   | `DESIGN.md` en de specs in `docs/superpowers/specs/` | Gewenst gedrag en identiteit | — |
+| 3   | Eigen Qweon-code (zie §3.1) | Plan-, import- en uitvoeringslogica | Van ons: hergebruiken mag. |
 | 4   | Eerder eigen werk van Klarifai (§3.2) | Patronen voor stack, toegang en tests | Alleen patronen, opnieuw geschreven. Geen code, teksten, logo's of klantdata uit andere projecten. |
 | 5   | Corpus, `steroids` tag `qweon` (§3.3)                                                               | Naslag voor bewezen oplossingen                           | Licentie per repo volgen.                                                                                                     |
-| 6   | `fleetbase/fleetbase`, `nextcloud/maps`, `fleetbase/`, `mobile/navigator-app/` buiten `src/qweon`   | **Alleen inzien**                                         | Nooit code, migraties, templates, vertalingen of teksten overnemen of nauw parafraseren. Een idee noteer je in eigen woorden. |
-| 7   | `legacy/`                                                                                           | —                                                         | Niet gebruiken.                                                                                                               |
+| 6   | Repo's met een copyleftlicentie (zie §3.3) | **Alleen inzien** | Nooit code, migraties, templates, vertalingen of teksten overnemen of nauw parafraseren. Een idee noteer je in eigen woorden. |
 
-### 3.1 Eigen Qweon-code (porten)
+### 3.1 Eigen Qweon-code
 
-- `services/qweon-planner/src/*` bevat de VROOM/OSRM-plandienst, geocoding, herordenen en limieten. Deze dienst blijft bestaan, met tests (`npm run test`).
-- `fleetbase/packages/qweon-planning/server/src/Import/Validator.php` en `OrderAdapter.php` bevatten het JSON-importcontract: laad-/losadres, gewicht, volume, laadmeters en een extern ID dat uniek is per organisatie.
-- `fleetbase/packages/qweon-planning/server/src/Planning/Controller.php` regelt snapshot, fingerprint, voorstel maken, herordenen met revisiecontrole en vrijgeven in een transactie.
-- `fleetbase/packages/qweon-planning/server/src/Execution/Controller.php` regelt chauffeurslogin, de rit van vandaag en stop afmelden (idempotent, in volgorde).
-- `mobile/navigator-app/src/qweon/*` bevat de chauffeursschermen, de API-client, de sessie en de MapLibre-kaart in een WebView (`map-html.ts`).
-- `fleetbase/packages/qweon-planning/addon/components/qweon-workspace.*` en `qweon-map.js` beschrijven het werkplekgedrag. Het is Ember, dus neem alleen het gedrag over, niet de code.
+- `services/qweon-planner/src/*` bevat de VROOM/OSRM-plandienst, geocoding, herordenen en limieten, met tests (`npm run test:planner`).
+- `apps/api` bevat het JSON-importcontract (laad-/losadres, gewicht, volume, laadmeters en een extern ID dat uniek is per organisatie), de planning (snapshot, voorstel, herordenen met revisiecontrole en vrijgeven in een transactie) en de chauffeurs-API (de rit van vandaag en stops afmelden, idempotent en in volgorde).
+- `apps/web` bevat de plannerwerkplek en `apps/driver` de chauffeursapp.
 
 ### 3.2 Eerder eigen werk (niet openbaar)
 
@@ -58,8 +53,6 @@ Patronen voor de stack (Vite/React met TanStack Query, FastAPI met async SQLAlch
 | reinterpretcat/vrp, PyVRP/PyVRP, graphhopper/jsprit   | Apache/MIT/Apache | Randgevallen en testscenario's voor pickup-delivery, capaciteit en onhaalbaarheid.                                                                                                                                                        |
 | TimefoldAI/timefold-quickstarts                       | Apache-2.0        | Domeinmodel en werkplek van de vehicle-routing-quickstart.                                                                                                                                                                                |
 | Project OSRM (via planner)                            | BSD-2             | Eigen routeserver.                                                                                                                                                                                                                        |
-| fleetbase/fleetbase, nextcloud/maps                   | AGPL-3.0          | Alleen inzien (§3, regel 7).                                                                                                                                                                                                              |
-| Addepar/ember-table, adopted-ember-addons/ember-paper | —                 | Niet relevant, want geen Ember meer.                                                                                                                                                                                                      |
 
 **Design en UI** (verplicht raadplegen vóór je een scherm bouwt; zie §8 Design):
 
@@ -75,7 +68,7 @@ Patronen voor de stack (Vite/React met TanStack Query, FastAPI met async SQLAlch
 | twentyhq/twenty                                                                       | AGPL-3.0 + commercieel | **Alleen inzien.**                                                                                                                                                                                                                                                                  |
 | DavidHDev/react-bits                                                                  | MIT + Commons Clause   | **Niet gebruiken** (Commons Clause verbiedt verkopen).                                                                                                                                                                                                                              |
 
-Zoek met `steroids search` (per repo of per tag). Een naslag zonder treffer is een lacune in de corpus; stel dan een repo voor.
+`steroids` is de lokale zoekindex van Klarifai over deze openbare repo's; die index zit niet in deze repository. Zonder die index zoek je direct in de repo's op GitHub. Vind je geen bruikbaar voorbeeld, stel dan een repo voor.
 
 ## 4. Architectuur
 
@@ -88,8 +81,7 @@ infra           Postgres, eigen OSRM (NL + grensregio), VROOM, PDOK Locatieserve
 ```
 
 - **Kaart:** MapLibre GL met OpenFreeMap Positron en zichtbare bronvermelding. Kaartuitval blokkeert nooit opdrachten of ritbediening.
-- **Niet gebruiken:** Mapbox, Google Maps/Routes, andere betaalde kaart-API's, Fleetbase-pakketten, en afhankelijkheden onder AGPL, GPL, SSPL of een onbekende licentie.
-- **Opruimen na overstap:** `fleetbase/`, `mobile/navigator-app/`, `legacy/`, `deployment/fleetbase/` en `scripts/fleetbase-*`. Dat gebeurt alleen in een eigen taak en na akkoord. Let op: `legacy/` staat in geen enkele Git-repo en bestaat alleen op deze laptop; archiveer het (na akkoord) vóór verwijderen. De root-`LICENSE.md` (AGPL) wordt vervangen volgens het contract met de klant.
+- **Niet gebruiken:** Mapbox, Google Maps/Routes, andere betaalde kaart-API's, en afhankelijkheden onder AGPL, GPL, SSPL of een onbekende licentie.
 
 ## 5. Organisaties, rollen en toegang
 
@@ -117,7 +109,7 @@ infra           Postgres, eigen OSRM (NL + grensregio), VROOM, PDOK Locatieserve
 
 ## 7. Scope
 
-**Nodig voor live** (gedrag volgens `docs/acceptatie.md`):
+**Nodig voor live:**
 
 1. Inloggen, wachtwoord vergeten, uitnodigen en uitloggen.
 2. Beheer van busjes, chauffeurs en vertrekadressen, inclusief nieuw wachtwoord en deactiveren.
@@ -155,7 +147,7 @@ infra           Postgres, eigen OSRM (NL + grensregio), VROOM, PDOK Locatieserve
 - **Design:** Qweon-identiteit, Google Maps-achtige app-schil, bewezen patronen uit de corpus:
   - **app-schil:** smalle rail links met icoon plus label (desktop), balk onderin (mobiel); kaartpagina's vullen het vlak met zwevende panelen; accountmenu achter de avatar;
   - **eerst de corpus:** zoek per scherm een voorbeeld in shadcn-ui/ui (blocks) of TailAdmin en bouw daarop voort; noteer de bron in `NOTICE`. Niets zelf verzinnen wat daar al bestaat;
-  - **taste-skill** en de "De-slop"-lijst uit het RoboNuggets-designpakket gelden voor ieder scherm;
+  - **taste-skill** en de "De-slop"-lijst uit het RoboNuggets-designpakket (externe ontwerpregels, niet in deze repository) gelden voor ieder scherm;
   - richting **Dienstregeling** (gekozen 24-09-2026): kleuren, typeschaal, vormen en verboden staan in `DESIGN.md` en als tokens in `apps/web/src/styles/index.css`; geen puur wit of zwart, geen losse pixelwaarden;
   - iconen: lucide-react; lettertype Schibsted Grotesk (OFL-1.1);
   - Nederlandse labels;
@@ -177,8 +169,8 @@ infra           Postgres, eigen OSRM (NL + grensregio), VROOM, PDOK Locatieserve
    - web: typecheck, lint en Vitest;
    - API: pytest en `alembic check`;
    - chauffeursapp: typecheck en Jest;
-   - plandienst: `npm run test`.
-5. Werk `docs/acceptatie.md` en de beslissingen hieronder bij, met echte uitkomsten.
+   - plandienst: `npm run test:planner`.
+5. Werk het opleverbewijs in `docs/acceptance/` en de beslissingen hieronder bij, met echte uitkomsten.
 6. Rapporteer wat je van welke bron hebt overgenomen, wat je hebt aangepast en wat je hebt getest. Commit alleen op verzoek.
 
 ## 10. Klaar voor live
@@ -211,8 +203,3 @@ Standaard tussen haakjes. Wijk je van de standaard af, vraag het dan eerst.
 | D11 | Chauffeursapp: ontwerp en basis                         | **besloten 24-09-2026:** vormgeving naar **Spoke** (voorheen Circuit; beeldreferentie, geen code): lichte kaart met genummerde stops, blad onderin met stoplijst en tijden, stopdetail als lijst, "Route voltooid"-moment. Basis: **obytes/react-native-template-obytes** (MIT; Expo Router, Uniwind/Tailwind v4, TanStack Query, zod, Jest/Maestro), componenten **heroui-inc/heroui-native** (Apache-2.0; bladen, lijstgroepen, toasts), kaart **maplibre/maplibre-react-native** (MIT) met OpenFreeMap, blad **@gorhom/bottom-sheet** (MIT). Navigeren via Google Maps/Waze; Ferrostar (BSD-3) later. Alles staat in de corpus (tag `qweon`). |
 | D12 | Taal van de plandienst                                  | open (Node-dienst houden)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 
-## 12. Wat vervalt
-
-- De eerdere takenlijst op basis van Fleetbase (13 taken) wordt vervangen.
-- `docs/go-live.md`: K2 en K3 (Fleetbase-afscherming) vervallen. K1 en K4–K9 blijven als eis, vertaald naar de nieuwe stack.
-- `DESIGN.md`: de Fleetbase- en Ember-verwijzingen worden in een eigen taak herschreven voor de nieuwe stack.

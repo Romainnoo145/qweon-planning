@@ -1,5 +1,5 @@
-// Adapted from Qweon's legacy optimizer: shipment pairing, independent load
-// verification and road providers. Fleetbase owns persistence and revisions.
+// Shipment pairing, independent load verification and road providers.
+// Orders, proposals and their revisions live in the API (apps/api), not in this service.
 import { OptimizationError, record, requestJson, roadMatrix, roadRoute, serviceUrl, validCoordinates } from './providers.ts';
 import type { ProviderOptions } from './providers.ts';
 import { MatrixPoints } from './matrix-points.ts';

@@ -8,6 +8,8 @@
 
 **Tech Stack:** React 19, TypeScript, TanStack Query, bestaande componenten, MapLibre, FastAPI/Postgres, Vitest/Playwright.
 
+> **Stand 15 december 2026:** dit plan is van 8 oktober 2026 en is daarna niet bijgewerkt. Waar de code afwijkt, geldt de code. Het opleverbewijs van de demo staat in `docs/acceptance/belgie-demo.md`.
+
 **Spec:** [Ontwerp en acceptatie](../specs/2026-10-08-belgie-demo.md), met name B. **Dependency:** [Plan A](2026-10-08-belgie-a-routing.md).
 
 ## Global Constraints

@@ -20,7 +20,7 @@ concurrency:
 env:
   NODE_VERSION: '24.19.0'
   PYTHON_VERSION: '3.12'
-  # npm 11: npm 10.9 loopt op deze workspace vast (zie masterprompt).
+  # npm 11: npm 10.9 loopt op deze workspace vast (zie README).
   NPM_VERSION: '11.6.2'
 
 jobs:
@@ -57,7 +57,7 @@ jobs:
       - name: Tests chauffeursapp
         run: npm run test:driver
       - name: Tests plandienst
-        run: node --test services/qweon-planner/tests/*.test.mjs
+        run: npm run test:planner
       - name: Postgres
         run: npm run dev:prepare && npm run dev:db
       - name: Tests API

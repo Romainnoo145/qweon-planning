@@ -17,15 +17,11 @@ playwright-report/
 *.tsbuildinfo
 .env*
 data/
-scripts/fleetbase-seed.state.json*
 !.env.example
 
 .superpowers/
 # Overdracht voor de demo: bevat demowachtwoorden, blijft lokaal.
 /HANDOFF.md
-/fleetbase/
-mobile/navigator-app/
-/legacy/
 
 # E2E-resultaten (Playwright)
 /test-results/

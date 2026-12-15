@@ -20,7 +20,7 @@ Ontwerpaannames, geen feiten over de bedrijfsvoering: één gezamenlijk depot in
 
 ## Huidige basis en vastgestelde tekorten
 
-Bron is de actuele code in `apps/web`, `apps/api`, `apps/driver` en `services/qweon-planner`. Oude Fleetbase-documentatie is niet leidend.
+Bron is de actuele code in `apps/web`, `apps/api`, `apps/driver` en `services/qweon-planner`.
 
 | Onderdeel | Huidige situatie | Te leveren |
 | --- | --- | --- |
@@ -32,7 +32,7 @@ Bron is de actuele code in `apps/web`, `apps/api`, `apps/driver` en `services/qw
 | Opdrachtstatus | `ready` heet 'Klaar'; afmelden wijzigt alleen ritstops | 'Planbaar' en afzonderlijk zicht op uitvoering |
 | Demodata | Utrecht, acht busjes, 12/32 opdrachten, datum bij opstart | België-scenario met zes busjes, 60/60 opdrachten en uitzonderingen |
 | Voortgang | Chauffeursapp/API nodig voor afmelden | Afgeschermde demosimulatie vanuit desktop, via dezelfde domeinlogica |
-| Publicatie | Lokale Vite-runner reset database; root-compose is legacy | Gebouwde app, HTTPS, blijvende data, afzonderlijke demo-omgeving |
+| Publicatie | Lokale Vite-runner reset database | Gebouwde app, HTTPS, blijvende data, afzonderlijke demo-omgeving |
 
 Deze bevindingen zijn code-inspectie, geen geslaagde runtime-acceptatie. Er is in deze chatsessie nog geen 60/6-benchmark, browsertest of livegang uitgevoerd.
 

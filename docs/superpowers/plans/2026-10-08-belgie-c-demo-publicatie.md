@@ -8,6 +8,8 @@
 
 **Tech Stack:** Bestaande React/FastAPI/Node-stack, Postgres, Docker Compose, Caddy, OSRM/VROOM, bestaande back-upscripts, Playwright.
 
+> **Stand 15 december 2026:** dit plan is van 8 oktober 2026 en is daarna niet bijgewerkt. Waar de code afwijkt, geldt de code. Het opleverbewijs van de demo staat in `docs/acceptance/belgie-demo.md`. De hosting is anders uitgevoerd dan C3 beschrijft: op 8 oktober 2026 is gekozen voor Vercel in plaats van één server met Docker Compose en Caddy (zie `docs/operations/belgie-hosting.md`, `vercel.json`, `Dockerfile.vercel` en `deployment/app/`). De Compose-, Caddy- en env-bestanden uit C3 zijn nooit gemaakt.
+
 **Spec:** [Ontwerp en acceptatie](../specs/2026-10-08-belgie-demo.md), met name C, hosting en acceptatie. **Dependencies:** [A](2026-10-08-belgie-a-routing.md) en [B](2026-10-08-belgie-b-desktop.md).
 
 ## Global Constraints
@@ -35,7 +37,7 @@
 - `apps/api/qweon/features/demo/seed.py`: gecontroleerde transactionele inrichting/herstart.
 - `apps/api/qweon/features/demo/{api,service,schemas,models}.py`: metadata, afgeschermde simulatie en idempotency.
 - `apps/web/src/features/demo/`: banner, scenarioselectie, simulatieknoppen en datumcontext.
-- `deployment/app/`: publiceerbare nieuwe stack; laat legacy root-compose met rust.
+- `deployment/app/`: publiceerbare nieuwe stack.
 - `docs/demo/belgie.md` en `docs/acceptance/belgie-demo.md`: klantklikpad respectievelijk controleerbaar opleverbewijs.
 
 ## C1 — Deterministisch scenario en beheerbare herstart
@@ -79,7 +81,7 @@ The `DemoAction` table has unique `(organisation_id,idempotency_key)` and stores
 
 ## C3 — Verpak een publiceerbare demo en bevestig hosting
 
-**Files:** Create `deployment/app/{compose.yaml,Caddyfile,Dockerfile.api,Dockerfile.web,Dockerfile.planner,README.md,env.example}`, `scripts/demo/hosted-smoke.mjs`, `docs/operations/belgie-hosting.md`. Modify `.dockerignore` (create if missing), `deployment/backup/RUNBOOK.md`, `docs/go-live.md` to distinguish the new stack and demo state.
+**Files:** Create `deployment/app/{compose.yaml,Caddyfile,Dockerfile.api,Dockerfile.web,Dockerfile.planner,README.md,env.example}`, `scripts/demo/hosted-smoke.mjs`, `docs/operations/belgie-hosting.md`. Modify `.dockerignore` (create if missing) and `deployment/backup/RUNBOOK.md` to distinguish the new stack and demo state.
 
 **Interfaces:** Compose project `qweon-belgie-demo`; private services `api`, `planner`, `postgres`, `osrm`, `vroom`, `mailcatcher`; only `web`/Caddy binds 80/443. Env example contains names and safe placeholders only: `DEMO_HOST`, `APP_ENV`, `DEMO_ENABLED`, `DEMO_ORGANISATION_ID`, `DEMO_DATABASE_NAME`, database credentials, internal routing URLs and mail settings. Use `APP_ENV=production` with internal SMTP catcher, never development cookies. Static frontend and `/api` share the same origin.
 
@@ -100,7 +102,7 @@ The `DemoAction` table has unique `(organisation_id,idempotency_key)` and stores
 - [ ] Run the complete path as the customer: login → practice day → add/edit/correct → calculate 60/6 with volume → reorder/pin/recalculate → assign → release → simulate pickup/delivery → check execution → logout/login. Verify example, exception and empty days; fleet/addressbook/team forms; tenant boundaries; capture of invite emails; inaccessible platform area.
 - [ ] Run Chromium at 1366×768 and 1440×900. Add Firefox and WebKit projects for login, map, planning, core form actions and reload. Use fresh isolated fixture data per run and one worker where state is shared. Record actual supported browser results, not just project configuration.
 - [ ] On target hosting, repeat A5's five 60/6 calculations and record timings ≤30 s plus memory and dataset version. Restart app services and confirm created order, proposal, progress and login still work. Test database restore separately. Verify cached known addresses remain usable if the geocoder is unavailable; show a recoverable error for a new address.
-- [ ] Run relevant final gates once after changes settle: `npm run lint`, `npm run format:check`, `npm run typecheck`, `npm run typecheck:e2e`, `npm run test:web`, planner tests, `npm run test:api`, migration check, web production build. Include driver tests/typecheck when shared API changes affect it. Run the repository's applicable license/secrets checks; do not run obsolete Fleetbase acceptance as proof of the new demo.
+- [ ] Run relevant final gates once after changes settle: `npm run lint`, `npm run format:check`, `npm run typecheck`, `npm run typecheck:e2e`, `npm run test:web`, planner tests, `npm run test:api`, migration check, web production build. Include driver tests/typecheck when shared API changes affect it. Run the repository's applicable license/secrets checks.
 - [ ] Self-review changes against all spec acceptance items and collect an independent review under the applicable review workflow before merging. Fix findings, then repeat only affected checks. Follow the user's chosen execution method; do not create chats or send messages to other tasks without authorization.
 - [ ] Write a short Dutch customer guide: URL, how to obtain credentials safely, the three named scenarios, 8–10 click steps, fictitious-data notice, simulation explanation and limitations (no traffic ETA, no mobile-install requirement, no live CMS sync). Keep internal implementation details out of the customer guide. Put full test evidence, commit, environment, scenario/dataset version and reset/rollback details in the separate acceptance document.
 - [ ] Return the tested URL and secure access instructions to the user. Do not email the customer automatically. Mark the demo delivered only after the public URL and customer flow have passed; if hosting/account access remains pending, describe the local ready state accurately and retain the outstanding deployment tasks.

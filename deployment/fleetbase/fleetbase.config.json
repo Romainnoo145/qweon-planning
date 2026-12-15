@@ -1,9 +1,0 @@
-{
-  "API_HOST": "http://localhost:8000",
-  "API_NAMESPACE": "int/v1",
-  "SOCKETCLUSTER_HOST": "localhost",
-  "SOCKETCLUSTER_PORT": 38000,
-  "SOCKETCLUSTER_PATH": "/socketcluster/",
-  "SOCKETCLUSTER_SECURE": false,
-  "OSRM_HOST": "https://router.project-osrm.org"
-}

@@ -17,9 +17,6 @@ data
 HANDOFF.md
 docs
 design-showcase
-fleetbase
-legacy
-mobile
 apps/driver
 apps/api/tests
 apps/api/migrations

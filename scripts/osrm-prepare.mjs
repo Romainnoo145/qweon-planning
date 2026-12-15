@@ -17,7 +17,7 @@
 // OSRM-stappen doorloopt (dataset-naam via OSRM_DATASET in compose). Dat samenvoegen zit niet in
 // dit script.
 //
-// Docker: `docker --config $DOCKER_CONFIG` (standaard /tmp/qweon-docker-public, zoals scripts/fleetbase*.mjs).
+// Docker: `docker --config $DOCKER_CONFIG` (standaard /tmp/qweon-docker-public).
 import { spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { createReadStream, createWriteStream, existsSync, mkdirSync, statSync } from 'node:fs';

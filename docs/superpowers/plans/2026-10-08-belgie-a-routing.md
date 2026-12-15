@@ -8,6 +8,8 @@
 
 **Tech Stack:** Node 24/TypeScript, Zod, FastAPI/Pydantic, SQLAlchemy/Postgres/Alembic, bestaande OSRM/VROOM-images.
 
+> **Stand 15 december 2026:** dit plan is van 8 oktober 2026 en is daarna niet bijgewerkt. Waar de code afwijkt, geldt de code. Het opleverbewijs van de demo staat in `docs/acceptance/belgie-demo.md`.
+
 **Spec:** [Ontwerp en acceptatie](../specs/2026-10-08-belgie-demo.md), met name A en de projectbrede eisen.
 
 ## Global Constraints
