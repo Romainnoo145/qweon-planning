@@ -15,7 +15,6 @@ export function PlanningOptions({
     else chosen.delete(dimension);
     onChange({
       ...value,
-      roundMode: 'single_depot_round',
       dimensions: (['weightKg', 'volumeLiters', 'loadMeterHundredths'] as const).filter((d) =>
         chosen.has(d),
       ),
@@ -28,8 +27,10 @@ export function PlanningOptions({
     >
       <legend className="px-1 font-medium">Capaciteit controleren</legend>
       <p className="mb-3 text-xs leading-5 text-gray-600">
-        De ronde start en eindigt bij het depot. Kies welke laadlimieten de planner naast gewicht
-        moet controleren.
+        {value.roundMode === 'single_depot_round'
+          ? 'De ronde start en eindigt bij het depot. '
+          : ''}
+        Kies welke laadlimieten de planner naast gewicht moet controleren.
       </p>
       <div className="flex flex-wrap gap-x-4 gap-y-2">
         <label className="flex items-center gap-2">

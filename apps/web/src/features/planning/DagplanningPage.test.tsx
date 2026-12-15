@@ -228,7 +228,7 @@ describe('DagplanningPage', () => {
     expect(body(post?.init)).toEqual({
       vehicleIds: ['v1'],
       dimensions: ['weightKg'],
-      roundMode: 'single_depot_round',
+      roundMode: 'paired',
     });
     expect(await screen.findByRole('list', { name: 'Stops van Bus 1' })).toBeInTheDocument();
     expect(screen.getByText('Voorstel berekend: 2 busjes · 3 opdrachten.')).toBeInTheDocument();
@@ -236,6 +236,52 @@ describe('DagplanningPage', () => {
       screen.queryByRole('dialog', { name: 'Routevoorstel controleren' }),
     ).not.toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Bewerken' })).toBeInTheDocument();
+  });
+
+  it('plant alleen in de demo als één depotronde', async () => {
+    // Arrange: dezelfde organisatie, maar met een actieve demo in de sessie.
+    const user = userEvent.setup();
+    const demo = {
+      scenarioId: 'belgie-v1',
+      revision: 1,
+      days: { example: DAY, practice: DAY, exceptions: DAY, empty: DAY },
+    };
+    const { calls } = mockApi({
+      ...baseHandlers(),
+      'GET /api/auth/me': () => ({ status: 200, body: { ...PLANNER, demo } }),
+      [`GET ${PROPOSAL_URL}`]: () => NOT_FOUND,
+      [`POST ${PROPOSAL_URL}`]: () => ({ status: 201, body: proposal() }),
+    });
+    renderApp(`/dagplanning?datum=${DAY}`);
+    expect(
+      await screen.findByText('De ronde start en eindigt bij het depot.', { exact: false }),
+    ).toBeInTheDocument();
+
+    // Act
+    await user.click(await screen.findByRole('button', { name: /Voorstel berekenen voor/ }));
+
+    // Assert
+    await waitFor(() =>
+      expect(calls.some((call) => call.key === `POST ${PROPOSAL_URL}`)).toBe(true),
+    );
+    const post = calls.find((call) => call.key === `POST ${PROPOSAL_URL}`);
+    expect(body(post?.init)).toMatchObject({ roundMode: 'single_depot_round' });
+  });
+
+  it('noemt het depot niet buiten de demo', async () => {
+    // Arrange
+    mockApi({ ...baseHandlers(), [`GET ${PROPOSAL_URL}`]: () => NOT_FOUND });
+
+    // Act
+    renderApp(`/dagplanning?datum=${DAY}`);
+
+    // Assert
+    expect(
+      await screen.findByRole('group', { name: 'Capaciteit controleren' }),
+    ).toBeInTheDocument();
+    expect(
+      screen.queryByText('De ronde start en eindigt bij het depot.', { exact: false }),
+    ).toBeNull();
   });
 
   it('toont een depotconcept direct en opent alleen bij Bewerken het gekozen busje', async () => {
@@ -690,7 +736,7 @@ describe('DagplanningPage', () => {
     expect(body(post?.init)).toEqual({
       vehicleIds: ['v1', 'v2'],
       dimensions: ['weightKg'],
-      roundMode: 'single_depot_round',
+      roundMode: 'paired',
     });
   });
 });

@@ -2,7 +2,11 @@ import uuid
 from datetime import UTC, date, datetime
 
 import pytest
-from sqlalchemy import select, func, make_url
+from pydantic import SecretStr
+from sqlalchemy import select, func, make_url, text
+
+from qweon.core.db import make_engine, make_session_factory
+from qweon.models import metadata
 
 from qweon.features.demo.scenario import load_scenario, brussels_date
 from qweon.features.demo.seed import seed_demo
@@ -35,12 +39,29 @@ def demo_settings(settings):
     return settings.model_copy(update={'demo_enabled': True, 'demo_organisation_id': uuid.uuid4(), 'demo_database_name': make_url(settings.database_url.get_secret_value()).database})
 
 
+@pytest.fixture
+def demo_cfg(settings, demo_database_url):
+    """Demo-instellingen op de eigen qweon_demo_-database, zodat de bewaking echt toetst."""
+    return demo_settings(settings.model_copy(update={'database_url': SecretStr(demo_database_url)}))
+
+
+@pytest.fixture
+async def demo_db(demo_cfg):
+    engine = make_engine(demo_cfg.database_url.get_secret_value())
+    tables = ', '.join(f'"{table.name}"' for table in reversed(metadata.sorted_tables))
+    async with engine.begin() as connection:
+        await connection.execute(text(f'TRUNCATE {tables} RESTART IDENTITY CASCADE'))
+    async with make_session_factory(engine)() as session:
+        yield session
+    await engine.dispose()
+
+
 async def count(db, model):
     return (await db.execute(select(func.count()).select_from(model))).scalar_one()
 
 
-async def test_seed_repeat_reset_preserves_accounts_and_dry_run(db, settings, clock):
-    cfg = demo_settings(settings)
+async def test_seed_repeat_reset_preserves_accounts_and_dry_run(demo_db, demo_cfg, clock):
+    db, cfg = demo_db, demo_cfg
     fake = FakePlanner()
     planner = PlannerClient(BASE, send=fake.send)
     args = (db, cfg, cfg.demo_organisation_id, ANCHOR, planner, clock.now())
@@ -72,9 +93,9 @@ async def test_seed_refuses_wrong_database_and_org_before_write(db, settings, cl
         assert await count(db, Order) == 0
 
 
-async def test_seed_failure_rolls_back(db, settings, clock, monkeypatch):
+async def test_seed_failure_rolls_back(demo_db, demo_cfg, clock, monkeypatch):
     from qweon.features.demo import seed
-    cfg = demo_settings(settings)
+    db, cfg = demo_db, demo_cfg
     planner = PlannerClient(BASE, send=FakePlanner().send)
     args = (db, cfg, cfg.demo_organisation_id, ANCHOR, planner, clock.now())
     await seed_demo(*args, apply=True, password='demo-password-at-least-12')

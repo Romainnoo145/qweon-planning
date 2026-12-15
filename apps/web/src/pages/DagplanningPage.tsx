@@ -21,7 +21,11 @@ import { VanSelection } from '@/features/planning/VanSelection';
 import { todayIso } from '@/lib/dates';
 import { ProposalDialog } from '@/features/planning/ProposalDialog';
 import { PlanningOptions } from '@/features/planning/PlanningOptions';
-import type { PlanningOptions as Options, Dimension } from '@/features/planning/api';
+import {
+  roundModeFor,
+  type Dimension,
+  type PlanningOptions as Options,
+} from '@/features/planning/api';
 import { useDemo, scenarioDate } from '@/features/demo/context';
 
 const MapCanvas = lazy(() => import('@/features/map/MapCanvas'));
@@ -41,22 +45,23 @@ export function DagplanningPage() {
   const fleet = usePlanningFleet();
   const [choice, setChoice] = useState<{ day: string; value: Options } | null>(null);
   const defaultDepot = fleet.data?.places?.find((p) => p.active && p.isDefault);
+  const roundMode = roundModeFor(demo);
   const options: Options =
     choice?.day === day
       ? choice.value
       : storedProposal
         ? {
             dimensions: storedProposal.dimensions as Dimension[],
-            roundMode: 'single_depot_round',
+            roundMode: storedProposal.roundMode ?? roundMode,
           }
         : {
             dimensions: demo ? ['weightKg', 'volumeLiters'] : ['weightKg'],
-            roundMode: 'single_depot_round',
+            roundMode,
           };
   const changed =
     storedProposal?.status === 'draft' &&
     (JSON.stringify(options.dimensions) !== JSON.stringify(storedProposal.dimensions) ||
-      options.roundMode !== (storedProposal.roundMode ?? 'single_depot_round'));
+      options.roundMode !== (storedProposal.roundMode ?? roundMode));
   const proposal = changed ? null : storedProposal;
   const noProposal = proposalQuery.isSuccess && proposal === null;
 

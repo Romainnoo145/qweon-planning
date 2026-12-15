@@ -3,6 +3,15 @@ import { z } from 'zod';
 import { ApiError, apiRequest } from '@/lib/api';
 export type Dimension = 'weightKg' | 'volumeLiters' | 'loadMeterHundredths';
 export type RoundMode = 'paired' | 'single_depot_round';
+
+/**
+ * Eén depotronde (iedere opdracht laadt of lost bij het depot) is demogedrag: alleen de
+ * België-demo werkt zo. Gewone organisaties plannen ophalen en afleveren als paar, zoals
+ * voorheen; de API weigert anders elke opdracht die niet bij het depot begint of eindigt.
+ */
+export function roundModeFor(demo: unknown): RoundMode {
+  return demo ? 'single_depot_round' : 'paired';
+}
 export interface PlanningOptions {
   dimensions: Dimension[];
   roundMode: RoundMode;
@@ -99,7 +108,7 @@ export function calculateProposal(
 ): Promise<Proposal> {
   return apiRequest(`${base(day)}/proposal`, {
     method: 'POST',
-    body: { vehicleIds, ...options, roundMode: 'single_depot_round' },
+    body: { vehicleIds, ...options },
     schema: proposalSchema,
   });
 }

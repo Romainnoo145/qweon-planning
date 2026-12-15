@@ -161,20 +161,20 @@ test('de planner importeert opdrachten en corrigeert een afgekeurd adres', async
   await fix.getByRole('button', { name: 'Deze locatie gebruiken' }).click();
   await expect(fix).toBeHidden();
   await page.keyboard.press('Escape');
-  await expect(page.getByRole('button', { name: 'Klaar 4' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Planbaar 4' })).toBeVisible();
 
-  // Een losse opdracht met de hand toevoegen, met pakketjes; zonder bekende locatie is het een
+  // Een losse opdracht met de hand toevoegen, met stuks; zonder bekende locatie is het een
   // concept, dus hij telt niet mee in het voorstel verderop.
   await page.getByRole('button', { name: 'Toevoegen', exact: true }).click();
   const add = await openDialog(page, 'Opdracht toevoegen');
   await add.getByRole('textbox', { name: 'Opdrachtnummer' }).fill(`E2E-${tag}-hand`);
   await add.getByRole('textbox', { name: 'Referentie' }).fill('Met de hand');
-  await add.getByRole('textbox', { name: 'Pakketjes' }).fill('4');
+  await add.getByRole('textbox', { name: 'Aantal stuks' }).fill('4');
   await add.getByRole('textbox', { name: 'Adres' }).first().fill('Hauptstraße 5, 10115 Berlin');
   await add.getByRole('textbox', { name: 'Adres' }).last().fill('Hauptstraße 7, 10115 Berlin');
   await add.getByRole('button', { name: 'Toevoegen' }).click();
   await expect(add).toBeHidden();
-  await expect(page.getByRole('row', { name: /Met de hand/ })).toContainText('4 pakketjes');
+  await expect(page.getByRole('row', { name: /Met de hand/ })).toContainText('4 stuks');
 });
 
 test('voorstel berekenen, een stop verschuiven, chauffeur kiezen en vrijgeven', async ({
@@ -186,23 +186,30 @@ test('voorstel berekenen, een stop verschuiven, chauffeur kiezen en vrijgeven', 
   // Alleen Bus 1 rijdt mee: zo krijgt precies één route stops en één chauffeur.
   await page.getByRole('checkbox', { name: /Bus 2/ }).click();
   await page.getByRole('button', { name: 'Voorstel berekenen voor 1 busje' }).click();
-  const stops = page.getByRole('list', { name: 'Stops van Bus 1' }).getByRole('listitem');
-  await expect(stops).toHaveCount(8, { timeout: 60_000 });
+  // Het concept staat eerst alleen-lezen op de pagina; aanpassen en vrijgeven gaan via Bewerken.
+  await expect(
+    page.getByRole('list', { name: 'Stops van Bus 1' }).getByRole('listitem'),
+  ).toHaveCount(8, { timeout: 60_000 });
+  await page.getByRole('button', { name: 'Bewerken' }).click();
+  const review = page.getByRole('dialog', { name: 'Routevoorstel controleren' });
+  const stops = review.getByRole('list', { name: 'Stops van Bus 1' }).getByRole('listitem');
+  await expect(stops).toHaveCount(8);
 
   // Een ophaalstop naar voren halen is altijd geldig (ophalen blijft vóór afleveren; 350 kg past).
   const texts = await stops.allInnerTexts();
   const pickup = texts.findIndex((text, index) => index > 0 && text.includes('Ophalen'));
   expect(pickup).toBeGreaterThan(0);
-  await page.getByRole('button', { name: `Acties voor stop ${pickup + 1}` }).click();
+  await review.getByRole('button', { name: `Acties voor stop ${pickup + 1}` }).click();
   await page.getByRole('menuitem', { name: 'Omhoog' }).click();
-  await expect(page.getByText('Volgorde met de hand aangepast')).toBeVisible();
+  await expect(review.getByText('Volgorde met de hand aangepast')).toBeVisible();
 
-  await page.getByRole('combobox', { name: 'Chauffeur voor Bus 1' }).click();
+  await review.getByRole('combobox', { name: 'Chauffeur voor Bus 1' }).click();
   await page.getByRole('option', { name: 'Piet Rijder' }).click();
-  await expect(page.getByRole('combobox', { name: 'Chauffeur voor Bus 1' })).toContainText(
+  await expect(review.getByRole('combobox', { name: 'Chauffeur voor Bus 1' })).toContainText(
     'Piet Rijder',
   );
-  await page.getByRole('button', { name: 'Vrijgeven' }).click();
+  await review.getByRole('button', { name: 'Vrijgeven aan chauffeurs' }).click();
+  await expect(review).toBeHidden();
   // Zichtbare tekst en de melding voor schermlezers zeggen allebei "Vrijgegeven om".
   await expect(page.getByText(/^Vrijgegeven om \d{2}:\d{2}$/)).toBeVisible();
   await expect(page.getByRole('status').filter({ hasText: 'Vrijgegeven om' })).toHaveCount(1);
@@ -240,5 +247,5 @@ test('de chauffeur meldt stops af en de planner ziet de voortgang', async ({ pag
 
   await signIn(page, adminEmail);
   await page.goto(`/dagplanning?datum=${day}`);
-  await expect(page.getByText('2 van 8 gedaan').first()).toBeVisible();
+  await expect(page.getByText('2 van 8 taken afgerond').first()).toBeVisible();
 });

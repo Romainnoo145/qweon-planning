@@ -53,9 +53,27 @@ def database_url() -> str:
     if not make_url(url).database or not make_url(url).database.endswith("_test"):
         pytest.fail("TEST_DATABASE_URL moet naar een database eindigend op _test wijzen.")
     asyncio.run(_recreate_database(url))
+    _migrate(url)
+    return url
+
+
+def _migrate(url: str) -> None:
     config = Config(str(API_DIR / "alembic.ini"))
     config.attributes["database_url"] = url
     command.upgrade(config, "head")
+
+
+@pytest.fixture(scope="session")
+def demo_database_url(database_url: str) -> str:
+    """Eigen wegwerpdatabase met het verplichte voorvoegsel `qweon_demo_`, naast de testdatabase.
+
+    De demo-inrichting weigert elke database waarvan de naam niet met `qweon_demo_` begint; zo
+    toetsen de seedtests die echte bewaking in plaats van een uitzondering voor tests.
+    """
+    target = make_url(database_url)
+    url = target.set(database=f"qweon_demo_{target.database}").render_as_string(hide_password=False)
+    asyncio.run(_recreate_database(url))
+    _migrate(url)
     return url
 
 
