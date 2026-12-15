@@ -1,0 +1,776 @@
+{
+  "vehicles": [
+    {
+      "id": 1,
+      "description": "Bus 1",
+      "profile": "car",
+      "start": [5.0785, 52.1035],
+      "end": [5.0785, 52.1035],
+      "capacity": [12],
+      "time_window": [25200, 64800]
+    },
+    {
+      "id": 2,
+      "description": "Bus 2",
+      "profile": "car",
+      "start": [5.0785, 52.1035],
+      "end": [5.0785, 52.1035],
+      "capacity": [12],
+      "time_window": [25200, 64800]
+    },
+    {
+      "id": 3,
+      "description": "Bus 3",
+      "profile": "car",
+      "start": [5.0785, 52.1035],
+      "end": [5.0785, 52.1035],
+      "capacity": [12],
+      "time_window": [25200, 64800]
+    },
+    {
+      "id": 4,
+      "description": "Bus 4",
+      "profile": "car",
+      "start": [5.0785, 52.1035],
+      "end": [5.0785, 52.1035],
+      "capacity": [12],
+      "time_window": [25200, 64800]
+    },
+    {
+      "id": 5,
+      "description": "Bus 5",
+      "profile": "car",
+      "start": [5.0785, 52.1035],
+      "end": [5.0785, 52.1035],
+      "capacity": [12],
+      "time_window": [25200, 64800]
+    },
+    {
+      "id": 6,
+      "description": "Bus 6",
+      "profile": "car",
+      "start": [5.0785, 52.1035],
+      "end": [5.0785, 52.1035],
+      "capacity": [12],
+      "time_window": [25200, 64800]
+    },
+    {
+      "id": 7,
+      "description": "Bus 7",
+      "profile": "car",
+      "start": [5.0785, 52.1035],
+      "end": [5.0785, 52.1035],
+      "capacity": [12],
+      "time_window": [25200, 64800]
+    },
+    {
+      "id": 8,
+      "description": "Bus 8",
+      "profile": "car",
+      "start": [5.0785, 52.1035],
+      "end": [5.0785, 52.1035],
+      "capacity": [12],
+      "time_window": [25200, 64800]
+    },
+    {
+      "id": 9,
+      "description": "Bus 9",
+      "profile": "car",
+      "start": [5.0785, 52.1035],
+      "end": [5.0785, 52.1035],
+      "capacity": [12],
+      "time_window": [25200, 64800]
+    },
+    {
+      "id": 10,
+      "description": "Bus 10",
+      "profile": "car",
+      "start": [5.0785, 52.1035],
+      "end": [5.0785, 52.1035],
+      "capacity": [12],
+      "time_window": [25200, 64800]
+    }
+  ],
+  "shipments": [
+    {
+      "amount": [1],
+      "pickup": {
+        "id": 1000,
+        "description": "Utrecht Centraal",
+        "location": [5.1101, 52.0894],
+        "service": 300,
+        "time_windows": [[28800, 39600]]
+      },
+      "delivery": {
+        "id": 2000,
+        "description": "Zeist Centrum",
+        "location": [5.233, 52.089],
+        "service": 300,
+        "time_windows": [[36000, 57600]]
+      }
+    },
+    {
+      "amount": [2],
+      "pickup": {
+        "id": 1001,
+        "description": "Utrecht Science Park",
+        "location": [5.176, 52.085],
+        "service": 300,
+        "time_windows": [[32400, 43200]]
+      },
+      "delivery": {
+        "id": 2001,
+        "description": "Veenendaal De Batterijen",
+        "location": [5.54, 52.038],
+        "service": 300,
+        "time_windows": [[43200, 61200]]
+      }
+    },
+    {
+      "amount": [3],
+      "pickup": {
+        "id": 1002,
+        "description": "Leidsche Rijn Centrum",
+        "location": [5.06, 52.098],
+        "service": 300,
+        "time_windows": [[27000, 36000]]
+      },
+      "delivery": {
+        "id": 2002,
+        "description": "Bunnik",
+        "location": [5.197, 52.066],
+        "service": 300,
+        "time_windows": [[46800, 54000]]
+      }
+    },
+    {
+      "amount": [1],
+      "pickup": {
+        "id": 1003,
+        "description": "Utrecht Overvecht",
+        "location": [5.115, 52.116],
+        "service": 300,
+        "time_windows": [[36000, 46800]]
+      },
+      "delivery": {
+        "id": 2003,
+        "description": "Baarn",
+        "location": [5.288, 52.211],
+        "service": 300,
+        "time_windows": [[39600, 50400]]
+      }
+    },
+    {
+      "amount": [2],
+      "pickup": {
+        "id": 1004,
+        "description": "Utrecht Kanaleneiland",
+        "location": [5.093, 52.072],
+        "service": 300,
+        "time_windows": [[28800, 39600]]
+      },
+      "delivery": {
+        "id": 2004,
+        "description": "Utrecht Science Park",
+        "location": [5.176, 52.085],
+        "service": 300,
+        "time_windows": [[32400, 61200]]
+      }
+    },
+    {
+      "amount": [3],
+      "pickup": {
+        "id": 1005,
+        "description": "Utrecht Lunetten",
+        "location": [5.137, 52.064],
+        "service": 300,
+        "time_windows": [[32400, 43200]]
+      },
+      "delivery": {
+        "id": 2005,
+        "description": "Amersfoort Centrum",
+        "location": [5.387, 52.156],
+        "service": 300,
+        "time_windows": [[36000, 57600]]
+      }
+    },
+    {
+      "amount": [1],
+      "pickup": {
+        "id": 1006,
+        "description": "Utrecht Wittevrouwen",
+        "location": [5.133, 52.096],
+        "service": 300,
+        "time_windows": [[27000, 36000]]
+      },
+      "delivery": {
+        "id": 2006,
+        "description": "Den Dolder",
+        "location": [5.24, 52.14],
+        "service": 300,
+        "time_windows": [[43200, 61200]]
+      }
+    },
+    {
+      "amount": [2],
+      "pickup": {
+        "id": 1007,
+        "description": "Utrecht Hoograven",
+        "location": [5.125, 52.073],
+        "service": 300,
+        "time_windows": [[36000, 46800]]
+      },
+      "delivery": {
+        "id": 2007,
+        "description": "Houten Centrum",
+        "location": [5.169, 52.028],
+        "service": 300,
+        "time_windows": [[46800, 54000]]
+      }
+    },
+    {
+      "amount": [3],
+      "pickup": {
+        "id": 1008,
+        "description": "Amersfoort Centrum",
+        "location": [5.387, 52.156],
+        "service": 300,
+        "time_windows": [[28800, 39600]]
+      },
+      "delivery": {
+        "id": 2008,
+        "description": "Doorn",
+        "location": [5.342, 52.033],
+        "service": 300,
+        "time_windows": [[39600, 50400]]
+      }
+    },
+    {
+      "amount": [1],
+      "pickup": {
+        "id": 1009,
+        "description": "Amersfoort Vathorst",
+        "location": [5.423, 52.193],
+        "service": 300,
+        "time_windows": [[32400, 43200]]
+      },
+      "delivery": {
+        "id": 2009,
+        "description": "Vianen",
+        "location": [5.093, 51.992],
+        "service": 300,
+        "time_windows": [[32400, 61200]]
+      }
+    },
+    {
+      "amount": [2],
+      "pickup": {
+        "id": 1010,
+        "description": "Amersfoort Nieuwland",
+        "location": [5.373, 52.18],
+        "service": 300,
+        "time_windows": [[27000, 36000]]
+      },
+      "delivery": {
+        "id": 2010,
+        "description": "Utrecht Overvecht",
+        "location": [5.115, 52.116],
+        "service": 300,
+        "time_windows": [[36000, 57600]]
+      }
+    },
+    {
+      "amount": [3],
+      "pickup": {
+        "id": 1011,
+        "description": "Amersfoort De Hoef",
+        "location": [5.365, 52.146],
+        "service": 300,
+        "time_windows": [[36000, 46800]]
+      },
+      "delivery": {
+        "id": 2011,
+        "description": "Amersfoort Nieuwland",
+        "location": [5.373, 52.18],
+        "service": 300,
+        "time_windows": [[43200, 61200]]
+      }
+    },
+    {
+      "amount": [1],
+      "pickup": {
+        "id": 1012,
+        "description": "Amersfoort Kattenbroek",
+        "location": [5.415, 52.172],
+        "service": 300,
+        "time_windows": [[28800, 39600]]
+      },
+      "delivery": {
+        "id": 2012,
+        "description": "Nieuwegein Galecop",
+        "location": [5.066, 52.046],
+        "service": 300,
+        "time_windows": [[46800, 54000]]
+      }
+    },
+    {
+      "amount": [2],
+      "pickup": {
+        "id": 1013,
+        "description": "Zeist Centrum",
+        "location": [5.233, 52.089],
+        "service": 300,
+        "time_windows": [[32400, 43200]]
+      },
+      "delivery": {
+        "id": 2013,
+        "description": "Houten Castellum",
+        "location": [5.16, 52.022],
+        "service": 300,
+        "time_windows": [[39600, 50400]]
+      }
+    },
+    {
+      "amount": [3],
+      "pickup": {
+        "id": 1014,
+        "description": "Zeist Kerckebosch",
+        "location": [5.25, 52.078],
+        "service": 300,
+        "time_windows": [[27000, 36000]]
+      },
+      "delivery": {
+        "id": 2014,
+        "description": "Bilthoven",
+        "location": [5.203, 52.13],
+        "service": 300,
+        "time_windows": [[32400, 61200]]
+      }
+    },
+    {
+      "amount": [1],
+      "pickup": {
+        "id": 1015,
+        "description": "Den Dolder",
+        "location": [5.24, 52.14],
+        "service": 300,
+        "time_windows": [[36000, 46800]]
+      },
+      "delivery": {
+        "id": 2015,
+        "description": "Rhenen",
+        "location": [5.582, 51.958],
+        "service": 300,
+        "time_windows": [[36000, 57600]]
+      }
+    },
+    {
+      "amount": [2],
+      "pickup": {
+        "id": 1016,
+        "description": "Nieuwegein City",
+        "location": [5.083, 52.029],
+        "service": 300,
+        "time_windows": [[28800, 39600]]
+      },
+      "delivery": {
+        "id": 2016,
+        "description": "Utrecht Lunetten",
+        "location": [5.137, 52.064],
+        "service": 300,
+        "time_windows": [[43200, 61200]]
+      }
+    },
+    {
+      "amount": [3],
+      "pickup": {
+        "id": 1017,
+        "description": "Nieuwegein Galecop",
+        "location": [5.066, 52.046],
+        "service": 300,
+        "time_windows": [[32400, 43200]]
+      },
+      "delivery": {
+        "id": 2017,
+        "description": "Amersfoort Kattenbroek",
+        "location": [5.415, 52.172],
+        "service": 300,
+        "time_windows": [[46800, 54000]]
+      }
+    },
+    {
+      "amount": [1],
+      "pickup": {
+        "id": 1018,
+        "description": "Nieuwegein Plettenburg",
+        "location": [5.104, 52.021],
+        "service": 300,
+        "time_windows": [[27000, 36000]]
+      },
+      "delivery": {
+        "id": 2018,
+        "description": "Veenendaal Centrum",
+        "location": [5.558, 52.027],
+        "service": 300,
+        "time_windows": [[39600, 50400]]
+      }
+    },
+    {
+      "amount": [2],
+      "pickup": {
+        "id": 1019,
+        "description": "Veenendaal Centrum",
+        "location": [5.558, 52.027],
+        "service": 300,
+        "time_windows": [[36000, 46800]]
+      },
+      "delivery": {
+        "id": 2019,
+        "description": "Woerden",
+        "location": [4.884, 52.085],
+        "service": 300,
+        "time_windows": [[32400, 61200]]
+      }
+    },
+    {
+      "amount": [3],
+      "pickup": {
+        "id": 1020,
+        "description": "Veenendaal De Batterijen",
+        "location": [5.54, 52.038],
+        "service": 300,
+        "time_windows": [[28800, 39600]]
+      },
+      "delivery": {
+        "id": 2020,
+        "description": "Soest",
+        "location": [5.3, 52.174],
+        "service": 300,
+        "time_windows": [[36000, 57600]]
+      }
+    },
+    {
+      "amount": [1],
+      "pickup": {
+        "id": 1021,
+        "description": "Veenendaal Dragonder",
+        "location": [5.575, 52.018],
+        "service": 300,
+        "time_windows": [[32400, 43200]]
+      },
+      "delivery": {
+        "id": 2021,
+        "description": "Utrecht Centraal",
+        "location": [5.1101, 52.0894],
+        "service": 300,
+        "time_windows": [[43200, 61200]]
+      }
+    },
+    {
+      "amount": [2],
+      "pickup": {
+        "id": 1022,
+        "description": "Houten Centrum",
+        "location": [5.169, 52.028],
+        "service": 300,
+        "time_windows": [[27000, 36000]]
+      },
+      "delivery": {
+        "id": 2022,
+        "description": "Utrecht Hoograven",
+        "location": [5.125, 52.073],
+        "service": 300,
+        "time_windows": [[46800, 54000]]
+      }
+    },
+    {
+      "amount": [3],
+      "pickup": {
+        "id": 1023,
+        "description": "Houten Schoneveld",
+        "location": [5.145, 52.035],
+        "service": 300,
+        "time_windows": [[36000, 46800]]
+      },
+      "delivery": {
+        "id": 2023,
+        "description": "Zeist Kerckebosch",
+        "location": [5.25, 52.078],
+        "service": 300,
+        "time_windows": [[39600, 50400]]
+      }
+    },
+    {
+      "amount": [1],
+      "pickup": {
+        "id": 1024,
+        "description": "Houten Castellum",
+        "location": [5.16, 52.022],
+        "service": 300,
+        "time_windows": [[28800, 39600]]
+      },
+      "delivery": {
+        "id": 2024,
+        "description": "Veenendaal Dragonder",
+        "location": [5.575, 52.018],
+        "service": 300,
+        "time_windows": [[32400, 61200]]
+      }
+    },
+    {
+      "amount": [2],
+      "pickup": {
+        "id": 1025,
+        "description": "IJsselstein",
+        "location": [5.044, 52.02],
+        "service": 300,
+        "time_windows": [[32400, 43200]]
+      },
+      "delivery": {
+        "id": 2025,
+        "description": "Driebergen",
+        "location": [5.28, 52.052],
+        "service": 300,
+        "time_windows": [[36000, 57600]]
+      }
+    },
+    {
+      "amount": [3],
+      "pickup": {
+        "id": 1026,
+        "description": "Woerden",
+        "location": [4.884, 52.085],
+        "service": 300,
+        "time_windows": [[27000, 36000]]
+      },
+      "delivery": {
+        "id": 2026,
+        "description": "Wijk bij Duurstede",
+        "location": [5.344, 51.975],
+        "service": 300,
+        "time_windows": [[43200, 61200]]
+      }
+    },
+    {
+      "amount": [1],
+      "pickup": {
+        "id": 1027,
+        "description": "Bunnik",
+        "location": [5.197, 52.066],
+        "service": 300,
+        "time_windows": [[36000, 46800]]
+      },
+      "delivery": {
+        "id": 2027,
+        "description": "Leidsche Rijn Centrum",
+        "location": [5.06, 52.098],
+        "service": 300,
+        "time_windows": [[46800, 54000]]
+      }
+    },
+    {
+      "amount": [2],
+      "pickup": {
+        "id": 1028,
+        "description": "Driebergen",
+        "location": [5.28, 52.052],
+        "service": 300,
+        "time_windows": [[28800, 39600]]
+      },
+      "delivery": {
+        "id": 2028,
+        "description": "Amersfoort Vathorst",
+        "location": [5.423, 52.193],
+        "service": 300,
+        "time_windows": [[39600, 50400]]
+      }
+    },
+    {
+      "amount": [3],
+      "pickup": {
+        "id": 1029,
+        "description": "Doorn",
+        "location": [5.342, 52.033],
+        "service": 300,
+        "time_windows": [[32400, 43200]]
+      },
+      "delivery": {
+        "id": 2029,
+        "description": "Nieuwegein City",
+        "location": [5.083, 52.029],
+        "service": 300,
+        "time_windows": [[32400, 61200]]
+      }
+    },
+    {
+      "amount": [1],
+      "pickup": {
+        "id": 1030,
+        "description": "Maarssen",
+        "location": [5.035, 52.136],
+        "service": 300,
+        "time_windows": [[27000, 36000]]
+      },
+      "delivery": {
+        "id": 2030,
+        "description": "Houten Schoneveld",
+        "location": [5.145, 52.035],
+        "service": 300,
+        "time_windows": [[36000, 57600]]
+      }
+    },
+    {
+      "amount": [2],
+      "pickup": {
+        "id": 1031,
+        "description": "Bilthoven",
+        "location": [5.203, 52.13],
+        "service": 300,
+        "time_windows": [[36000, 46800]]
+      },
+      "delivery": {
+        "id": 2031,
+        "description": "Maarssen",
+        "location": [5.035, 52.136],
+        "service": 300,
+        "time_windows": [[43200, 61200]]
+      }
+    },
+    {
+      "amount": [3],
+      "pickup": {
+        "id": 1032,
+        "description": "De Bilt",
+        "location": [5.181, 52.11],
+        "service": 300,
+        "time_windows": [[28800, 39600]]
+      },
+      "delivery": {
+        "id": 2032,
+        "description": "Leusden",
+        "location": [5.43, 52.132],
+        "service": 300,
+        "time_windows": [[46800, 54000]]
+      }
+    },
+    {
+      "amount": [1],
+      "pickup": {
+        "id": 1033,
+        "description": "Soest",
+        "location": [5.3, 52.174],
+        "service": 300,
+        "time_windows": [[32400, 43200]]
+      },
+      "delivery": {
+        "id": 2033,
+        "description": "Utrecht Kanaleneiland",
+        "location": [5.093, 52.072],
+        "service": 300,
+        "time_windows": [[39600, 50400]]
+      }
+    },
+    {
+      "amount": [2],
+      "pickup": {
+        "id": 1034,
+        "description": "Baarn",
+        "location": [5.288, 52.211],
+        "service": 300,
+        "time_windows": [[27000, 36000]]
+      },
+      "delivery": {
+        "id": 2034,
+        "description": "Amersfoort De Hoef",
+        "location": [5.365, 52.146],
+        "service": 300,
+        "time_windows": [[32400, 61200]]
+      }
+    },
+    {
+      "amount": [3],
+      "pickup": {
+        "id": 1035,
+        "description": "Wijk bij Duurstede",
+        "location": [5.344, 51.975],
+        "service": 300,
+        "time_windows": [[36000, 46800]]
+      },
+      "delivery": {
+        "id": 2035,
+        "description": "Nieuwegein Plettenburg",
+        "location": [5.104, 52.021],
+        "service": 300,
+        "time_windows": [[36000, 57600]]
+      }
+    },
+    {
+      "amount": [1],
+      "pickup": {
+        "id": 1036,
+        "description": "Vianen",
+        "location": [5.093, 51.992],
+        "service": 300,
+        "time_windows": [[28800, 39600]]
+      },
+      "delivery": {
+        "id": 2036,
+        "description": "IJsselstein",
+        "location": [5.044, 52.02],
+        "service": 300,
+        "time_windows": [[43200, 61200]]
+      }
+    },
+    {
+      "amount": [2],
+      "pickup": {
+        "id": 1037,
+        "description": "Leusden",
+        "location": [5.43, 52.132],
+        "service": 300,
+        "time_windows": [[32400, 43200]]
+      },
+      "delivery": {
+        "id": 2037,
+        "description": "De Bilt",
+        "location": [5.181, 52.11],
+        "service": 300,
+        "time_windows": [[46800, 54000]]
+      }
+    },
+    {
+      "amount": [3],
+      "pickup": {
+        "id": 1038,
+        "description": "Rhenen",
+        "location": [5.582, 51.958],
+        "service": 300,
+        "time_windows": [[27000, 36000]]
+      },
+      "delivery": {
+        "id": 2038,
+        "description": "Breukelen",
+        "location": [5.001, 52.171],
+        "service": 300,
+        "time_windows": [[39600, 50400]]
+      }
+    },
+    {
+      "amount": [1],
+      "pickup": {
+        "id": 1039,
+        "description": "Breukelen",
+        "location": [5.001, 52.171],
+        "service": 300,
+        "time_windows": [[36000, 46800]]
+      },
+      "delivery": {
+        "id": 2039,
+        "description": "Utrecht Wittevrouwen",
+        "location": [5.133, 52.096],
+        "service": 300,
+        "time_windows": [[32400, 61200]]
+      }
+    }
+  ]
+}

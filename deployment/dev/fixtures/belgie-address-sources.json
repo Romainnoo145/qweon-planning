@@ -1,0 +1,188 @@
+{
+  "verifiedOn": "2026-10-08",
+  "source": "https://best.pr.fedservices.be/api/opendata/best/v1/belgianAddress/v2/addresses",
+  "license": "CC BY 4.0",
+  "notice": "Names and activities are fictional; no association with actual occupants or businesses. These public addresses are used solely for road routing.",
+  "addresses": [
+    {
+      "name": "Garage De Horizon",
+      "address": "Bruggestraat 182, 8770 Ingelmunster",
+      "sourceId": "https://data.vlaanderen.be/id/adres/1404241/2023-11-01T13:49:18+01:00"
+    },
+    {
+      "name": "Autohuis Veldzicht",
+      "address": "Oostrozebekestraat 173, 8770 Ingelmunster",
+      "sourceId": "https://data.vlaanderen.be/id/adres/1532854/2023-11-01T13:50:23+01:00"
+    },
+    {
+      "name": "Bandendienst Hazelaar",
+      "address": "Meulebekestraat 87, 8770 Ingelmunster",
+      "sourceId": "https://data.vlaanderen.be/id/adres/1527330/2023-11-01T13:50:18+01:00"
+    },
+    {
+      "name": "Garage Ter Linden",
+      "address": "Ingelmunstersteenweg 13, 8760 Meulebeke",
+      "sourceId": "https://data.vlaanderen.be/id/adres/30726723/2025-01-01T01:07:41+01:00"
+    },
+    {
+      "name": "Autocenter De Molen",
+      "address": "Pittemstraat 85, 8760 Meulebeke",
+      "sourceId": "https://data.vlaanderen.be/id/adres/30717753/2025-01-01T01:07:45+01:00"
+    },
+    {
+      "name": "Garage Vijfwegen",
+      "address": "Tieltstraat 132, 8760 Meulebeke",
+      "sourceId": "https://data.vlaanderen.be/id/adres/30719199/2025-01-01T01:07:47+01:00"
+    },
+    {
+      "name": "Garage Kastanje",
+      "address": "Kortrijksestraat 173, 8870 Izegem",
+      "sourceId": "https://data.vlaanderen.be/id/adres/1723325/2023-11-01T13:52:42+01:00"
+    },
+    {
+      "name": "Autohuis Korenveld",
+      "address": "Roeselaarsestraat 338, 8870 Izegem",
+      "sourceId": "https://data.vlaanderen.be/id/adres/1534231/2024-10-07T09:58:24+02:00"
+    },
+    {
+      "name": "Bandencenter Westhoek",
+      "address": "Lendeleedsestraat 124, 8870 Izegem",
+      "sourceId": "https://data.vlaanderen.be/id/adres/2005759/2023-11-01T13:53:05+01:00"
+    },
+    {
+      "name": "Garage De Wissel",
+      "address": "Prins Albertlaan 61, 8870 Izegem",
+      "sourceId": "https://data.vlaanderen.be/id/adres/2159733/2024-07-30T12:03:33+02:00"
+    },
+    {
+      "name": "Autoatelier De Brug",
+      "address": "Izegemsestraat 55, 8860 Lendelede",
+      "sourceId": "https://data.vlaanderen.be/id/adres/2061220/2023-11-01T13:07:34+01:00"
+    },
+    {
+      "name": "Garage Lindenhof",
+      "address": "Stationsstraat 52, 8860 Lendelede",
+      "sourceId": "https://data.vlaanderen.be/id/adres/2138801/2023-11-01T13:07:50+01:00"
+    },
+    {
+      "name": "Autocenter Mandel",
+      "address": "Diksmuidsesteenweg 212, 8800 Roeselare",
+      "sourceId": "https://data.vlaanderen.be/id/adres/1449847/2023-11-01T14:02:26+01:00"
+    },
+    {
+      "name": "Garage Dennendael",
+      "address": "Iepersestraat 298, 8800 Roeselare",
+      "sourceId": "https://data.vlaanderen.be/id/adres/2359855/2023-11-01T14:04:01+01:00"
+    },
+    {
+      "name": "Bandendienst Noordring",
+      "address": "Brugsesteenweg 272, 8800 Roeselare",
+      "sourceId": "https://data.vlaanderen.be/id/adres/1020095/2023-11-01T14:01:55+01:00"
+    },
+    {
+      "name": "Autoatelier De Zwaan",
+      "address": "Meensesteenweg 420, 8800 Roeselare",
+      "sourceId": "https://data.vlaanderen.be/id/adres/1409796/2023-11-01T14:06:21+01:00"
+    },
+    {
+      "name": "Garage Groeneweg",
+      "address": "Stationsstraat 83, 8830 Hooglede",
+      "sourceId": "https://data.vlaanderen.be/id/adres/3841976/2023-11-01T16:42:21+01:00"
+    },
+    {
+      "name": "Autohuis Het Kompas",
+      "address": "Oostnieuwkerksesteenweg 73, 8800 Roeselare",
+      "sourceId": "https://data.vlaanderen.be/id/adres/1144945/2023-11-01T14:07:03+01:00"
+    },
+    {
+      "name": "Garage Akkerzicht",
+      "address": "Bruggestraat 45, 8700 Tielt",
+      "sourceId": "https://data.vlaanderen.be/id/adres/30718019/2025-01-01T01:07:54+01:00"
+    },
+    {
+      "name": "Autocenter De Linde",
+      "address": "Wingensesteenweg 92, 8700 Tielt",
+      "sourceId": "https://data.vlaanderen.be/id/adres/30724657/2025-01-01T01:08:17+01:00"
+    },
+    {
+      "name": "Garage De Meander",
+      "address": "Deinsesteenweg 174, 8700 Tielt",
+      "sourceId": "https://data.vlaanderen.be/id/adres/30721860/2025-01-01T01:07:55+01:00"
+    },
+    {
+      "name": "Bandendienst Tieltse Poort",
+      "address": "Kortrijkstraat 81, 8700 Tielt",
+      "sourceId": "https://data.vlaanderen.be/id/adres/30718769/2025-01-01T01:08:04+01:00"
+    },
+    {
+      "name": "Autoatelier Zilverberk",
+      "address": "Tieltstraat 107, 8740 Pittem",
+      "sourceId": "https://data.vlaanderen.be/id/adres/331806/2023-11-01T14:17:14+01:00"
+    },
+    {
+      "name": "Garage Oostveld",
+      "address": "Stationsstraat 108, 8850 Ardooie",
+      "sourceId": "https://data.vlaanderen.be/id/adres/1534077/2023-11-01T14:25:28+01:00"
+    },
+    {
+      "name": "Garage Leiepoort",
+      "address": "Holstraat 53, 8790 Waregem",
+      "sourceId": "https://data.vlaanderen.be/id/adres/1111829/2023-11-01T13:16:08+01:00"
+    },
+    {
+      "name": "Autohuis De Velden",
+      "address": "Deerlijkseweg 163, 8790 Waregem",
+      "sourceId": "https://data.vlaanderen.be/id/adres/1830861/2023-11-01T13:14:56+01:00"
+    },
+    {
+      "name": "Bandencenter Zonnedal",
+      "address": "Anzegemseweg 28, 8790 Waregem",
+      "sourceId": "https://data.vlaanderen.be/id/adres/812500/2023-11-01T13:14:23+01:00"
+    },
+    {
+      "name": "Garage Rivierzicht",
+      "address": "Kortrijkseweg 219, 8791 Beveren",
+      "sourceId": "https://data.vlaanderen.be/id/adres/1905872/2023-11-01T13:16:46+01:00"
+    },
+    {
+      "name": "Autoatelier Het Spoor",
+      "address": "Rijksweg 231, 8710 Wielsbeke",
+      "sourceId": "https://data.vlaanderen.be/id/adres/2210744/2023-11-01T14:22:12+01:00"
+    },
+    {
+      "name": "Garage Hazenhof",
+      "address": "Dentergemstraat 78, 8780 Oostrozebeke",
+      "sourceId": "https://data.vlaanderen.be/id/adres/1921233/2023-11-01T14:15:28+01:00"
+    },
+    {
+      "name": "Autocenter Zuidpoort",
+      "address": "Doorniksesteenweg 113, 8500 Kortrijk",
+      "sourceId": "https://data.vlaanderen.be/id/adres/221381/2023-11-01T12:56:05+01:00"
+    },
+    {
+      "name": "Garage De Esdoorn",
+      "address": "Oudenaardsesteenweg 187, 8500 Kortrijk",
+      "sourceId": "https://data.vlaanderen.be/id/adres/1308501/2023-11-01T13:01:33+01:00"
+    },
+    {
+      "name": "Bandendienst Leiebocht",
+      "address": "Gentsesteenweg 107, 8500 Kortrijk",
+      "sourceId": "https://data.vlaanderen.be/id/adres/2229222/2023-11-01T12:56:48+01:00"
+    },
+    {
+      "name": "Autohuis De Valk",
+      "address": "Brugsesteenweg 249, 8520 Kuurne",
+      "sourceId": "https://data.vlaanderen.be/id/adres/1995606/2023-11-01T13:05:52+01:00"
+    },
+    {
+      "name": "Garage Elzenbroek",
+      "address": "Kortrijksesteenweg 152, 8530 Harelbeke",
+      "sourceId": "https://data.vlaanderen.be/id/adres/210348/2023-11-01T12:52:29+01:00"
+    },
+    {
+      "name": "Autoatelier Kanaalzicht",
+      "address": "Stationsstraat 13, 8530 Harelbeke",
+      "sourceId": "https://data.vlaanderen.be/id/adres/363528/2023-11-01T12:53:18+01:00"
+    }
+  ]
+}

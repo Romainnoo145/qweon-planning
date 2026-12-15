@@ -1,0 +1,12 @@
+# Dagelijkse opruiming volgens de bewaartermijnen (taak 16): verlopen sessies, gebruikte
+# linktokens en oude inlogtellers ouder dan 30 dagen. Installatie: zie deployment/backup/RUNBOOK.md.
+[Unit]
+Description=Qweon bewaartermijnen toepassen
+After=docker.service
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/qweon/backup.env
+# De API-container heeft de code en de databaseverbinding al.
+ExecStart=/bin/sh -c 'exec docker exec "$QWEON_API_CONTAINER" python -m qweon.cli purge-expired'
+NoNewPrivileges=true

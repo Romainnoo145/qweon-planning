@@ -1,0 +1,267 @@
+[
+  {
+    "method": "DELETE",
+    "path": "/api/auth/avatar",
+    "policy": "roles:org_admin,planner,platform_admin"
+  },
+  {
+    "method": "GET",
+    "path": "/api/auth/avatar",
+    "policy": "roles:org_admin,planner,platform_admin"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/auth/avatar",
+    "policy": "roles:org_admin,planner,platform_admin"
+  },
+  {
+    "method": "POST",
+    "path": "/api/auth/invitations/accept",
+    "policy": "public"
+  },
+  {
+    "method": "POST",
+    "path": "/api/auth/login",
+    "policy": "public"
+  },
+  {
+    "method": "POST",
+    "path": "/api/auth/logout",
+    "policy": "roles:org_admin,planner,platform_admin"
+  },
+  {
+    "method": "GET",
+    "path": "/api/auth/me",
+    "policy": "roles:org_admin,planner,platform_admin"
+  },
+  {
+    "method": "POST",
+    "path": "/api/auth/password/change",
+    "policy": "roles:org_admin,planner,platform_admin"
+  },
+  {
+    "method": "POST",
+    "path": "/api/auth/password/forgot",
+    "policy": "public"
+  },
+  {
+    "method": "POST",
+    "path": "/api/auth/password/reset",
+    "policy": "public"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/auth/profile",
+    "policy": "roles:org_admin,planner,platform_admin"
+  },
+  {
+    "method": "POST",
+    "path": "/api/driver/login",
+    "policy": "public"
+  },
+  {
+    "method": "POST",
+    "path": "/api/driver/logout",
+    "policy": "roles:driver"
+  },
+  {
+    "method": "GET",
+    "path": "/api/driver/me",
+    "policy": "roles:driver"
+  },
+  {
+    "method": "POST",
+    "path": "/api/driver/stops/{stop_id}/complete",
+    "policy": "roles:driver"
+  },
+  {
+    "method": "POST",
+    "path": "/api/driver/stops/{stop_id}/undo",
+    "policy": "roles:driver"
+  },
+  {
+    "method": "GET",
+    "path": "/api/driver/trips/today",
+    "policy": "roles:driver"
+  },
+  {
+    "method": "POST",
+    "path": "/api/driver/trips/{trip_id}/start",
+    "policy": "roles:driver"
+  },
+  {
+    "method": "GET",
+    "path": "/api/fleet",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "POST",
+    "path": "/api/fleet/drivers",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/fleet/drivers/{driver_id}",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "POST",
+    "path": "/api/fleet/drivers/{driver_id}/password",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "POST",
+    "path": "/api/fleet/places",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "POST",
+    "path": "/api/fleet/places/lookup",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/fleet/places/{place_id}",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "POST",
+    "path": "/api/fleet/vehicles",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/fleet/vehicles/{vehicle_id}",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "GET",
+    "path": "/api/orders",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "POST",
+    "path": "/api/orders",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "POST",
+    "path": "/api/orders/imports/commit",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "POST",
+    "path": "/api/orders/imports/preview",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "GET",
+    "path": "/api/orders/{order_id}",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/orders/{order_id}",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "POST",
+    "path": "/api/orders/{order_id}/cancel",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "POST",
+    "path": "/api/orders/{order_id}/stops/{kind}/resolve",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "GET",
+    "path": "/api/organisation/members",
+    "policy": "roles:org_admin"
+  },
+  {
+    "method": "POST",
+    "path": "/api/organisation/members",
+    "policy": "roles:org_admin"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/organisation/members/{user_id}",
+    "policy": "roles:org_admin"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/organisation/members/{user_id}",
+    "policy": "roles:org_admin"
+  },
+  {
+    "method": "POST",
+    "path": "/api/organisation/members/{user_id}/invitation",
+    "policy": "roles:org_admin"
+  },
+  {
+    "method": "POST",
+    "path": "/api/organisation/members/{user_id}/password-reset",
+    "policy": "roles:org_admin"
+  },
+  {
+    "method": "POST",
+    "path": "/api/planning/proposals/{proposal_id}/release",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "POST",
+    "path": "/api/planning/proposals/{proposal_id}/reorder",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/planning/proposals/{proposal_id}/routes/{vehicle_id}",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "POST",
+    "path": "/api/planning/proposals/{proposal_id}/transfer",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "POST",
+    "path": "/api/planning/proposals/{proposal_id}/withdraw",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "GET",
+    "path": "/api/planning/{day}/proposal",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "POST",
+    "path": "/api/planning/{day}/proposal",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "GET",
+    "path": "/api/planning/{day}/trips",
+    "policy": "roles:org_admin,planner"
+  },
+  {
+    "method": "GET",
+    "path": "/api/platform/organisations",
+    "policy": "roles:platform_admin"
+  },
+  {
+    "method": "POST",
+    "path": "/api/platform/organisations",
+    "policy": "roles:platform_admin"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/platform/organisations/{organisation_id}",
+    "policy": "roles:platform_admin"
+  },
+  {
+    "method": "GET",
+    "path": "/health",
+    "policy": "public"
+  }
+]

@@ -1,0 +1,8 @@
+dist/
+node_modules/
+.expo/
+apps/driver/android/
+apps/driver/ios/
+apps/api/
+package-lock.json
+apps/driver/src/uniwind-types.d.ts

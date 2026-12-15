@@ -1,0 +1,9 @@
+# Gegenereerd door expo prebuild; nooit handmatig bewerken of committen.
+/android
+/ios
+.expo/
+node_modules/
+*.apk
+*.aab
+*.jks
+*.keystore

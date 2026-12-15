@@ -1,0 +1,105 @@
+/*
+ * Thema van de chauffeursapp: Google Maps-stijl (besluit gebruiker 28-09-2026). Chauffeurs kennen
+ * Google Maps al, dus de app gebruikt dezelfde beeldtaal: witte vlakken, Google-blauw voor de
+ * hoofdactie en de route, Roboto (de systeemletter van Android), pilvormige knoppen, grijze iconen.
+ * Bewuste uitzondering op DESIGN.md (web-app blijft TailAdmin met lime).
+ * Opbouw naar heroui-inc/heroui-native, example/global.css en src/styles/variables.css (Apache-2.0;
+ * zie NOTICE).
+ *
+ * Contrast (WCAG 2.2): tekst #202124 op wit 16,1:1; secundair #5f6368 op wit 6,3:1 en op #f1f3f4
+ * 5,7:1; wit op blauw #1a73e8 4,5:1 (knoptekst, medium 16 sp); blauw #1a73e8 op wit 4,5:1;
+ * veldrand #80868b 3,7:1 (WCAG 1.4.11); fout #d93025 op wit 4,6:1.
+ */
+@import 'tailwindcss';
+@import 'uniwind';
+@import 'heroui-native/styles';
+
+@source './src';
+
+@theme {
+  --radius: 0.5rem;
+
+  /* Google-kleuren (Material/Google Maps). */
+  --color-g-blue: #1a73e8;
+  --color-g-blue-dark: #1967d2;
+  --color-g-blue-tint: #e8f0fe;
+  --color-g-text: #202124;
+  --color-g-text2: #5f6368;
+  --color-g-outline: #dadce0;
+  --color-g-field: #80868b;
+  --color-g-divider: #e8eaed;
+  --color-g-surface: #ffffff;
+  --color-g-surface2: #f1f3f4;
+  --color-g-green: #188038;
+  --color-g-red: #d93025;
+  --color-g-yellow: #f9ab00;
+  --color-g-yellow-tint: #fef7e0;
+}
+
+@layer theme {
+  :root {
+    @variant light {
+      /* Roboto, de Google-letter die op ieder Android-toestel al staat (niets mee te leveren). */
+      --font-normal: 'sans-serif';
+      --font-medium: 'sans-serif-medium';
+      --font-semibold: 'sans-serif-medium';
+      --font-bold: 'sans-serif-medium';
+
+      --background: #ffffff;
+      --foreground: #202124;
+
+      --surface: #ffffff;
+      --surface-foreground: #202124;
+      --surface-secondary: #f1f3f4;
+      --surface-secondary-foreground: #202124;
+      --surface-tertiary: #e8eaed;
+      --surface-tertiary-foreground: #202124;
+
+      --overlay: #ffffff;
+      --overlay-foreground: #202124;
+      --backdrop: rgb(32 33 36 / 0.32);
+
+      --muted: #5f6368;
+      /* Tonale knop (secondary) zoals de Google-knoppen "Route" en "Opslaan": lichtblauw vlak. */
+      --default: #e8f0fe;
+      --default-foreground: #1967d2;
+      --accent: #1a73e8;
+      --accent-foreground: #ffffff;
+
+      --field-background: #ffffff;
+      --field-foreground: #202124;
+      --field-placeholder: #5f6368;
+      --field-border: #80868b;
+
+      --success: #188038;
+      --success-foreground: #ffffff;
+      --warning: #f9ab00;
+      --warning-foreground: #202124;
+      --danger: #d93025;
+      --danger-foreground: #ffffff;
+
+      --segment: #ffffff;
+      --segment-foreground: #202124;
+
+      --border: #dadce0;
+      --separator: #e8eaed;
+      --focus: #1a73e8;
+      --link: #1a73e8;
+
+      --surface-shadow: 0 1px 2px 0 rgb(60 64 67 / 0.3), 0 1px 3px 1px rgb(60 64 67 / 0.15);
+      --overlay-shadow: 0 4px 8px 3px rgb(60 64 67 / 0.15), 0 1px 3px 0 rgb(60 64 67 / 0.3);
+      --field-shadow: none;
+    }
+
+    /*
+     * De app is alleen licht (userInterfaceStyle: light), maar Uniwind eist dat ieder thema dezelfde
+     * variabelen heeft. Donker krijgt daarom dezelfde letter; de kleuren van HeroUI blijven staan.
+     */
+    @variant dark {
+      --font-normal: 'sans-serif';
+      --font-medium: 'sans-serif-medium';
+      --font-semibold: 'sans-serif-medium';
+      --font-bold: 'sans-serif-medium';
+    }
+  }
+}

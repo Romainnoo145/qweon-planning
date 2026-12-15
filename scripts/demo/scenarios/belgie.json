@@ -1,0 +1,15 @@
+{
+  "version": "belgie-v2",
+  "organisationName": "Demobedrijf België · demo",
+  "loginEmail": "demo.belgie@example.com",
+  "sourceFixture": "deployment/dev/fixtures/belgie-60x6.json",
+  "drivers": [
+    "Koen Vermeire",
+    "Lotte Claeys",
+    "Bram Willems",
+    "Elias Maes",
+    "Sofie Verhaeghe",
+    "Tom De Smet"
+  ],
+  "vehicleNames": ["Bus 01", "Bus 02", "Bus 03", "Bus 04", "Bus 05", "Bus 06"]
+}

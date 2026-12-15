@@ -1,0 +1,21 @@
+{
+  "date": "2026-09-25",
+  "orders": [
+    {
+      "id": "SO-3001",
+      "reference": "Bakkerij De Vries",
+      "note": "Via de achteringang.",
+      "weightKg": 250,
+      "volumeM3": 1.25,
+      "loadMeters": 0.8,
+      "pickup": {
+        "name": "Magazijn Noord",
+        "address": "Industrieweg 1, 3542 AD Utrecht"
+      },
+      "delivery": {
+        "name": "Bakkerij De Vries",
+        "address": "Oudegracht 40, 3511 AR Utrecht"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2971 @@
+{
+  "revision": "belgie-v2",
+  "date": "2026-10-08",
+  "roundMode": "single_depot_round",
+  "dimensions": [
+    "weightKg",
+    "volumeLiters"
+  ],
+  "orders": [
+    {
+      "id": "DB-001",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.252948,
+        50.929575
+      ],
+      "demand": {
+        "weightKg": 80,
+        "volumeLiters": 600
+      }
+    },
+    {
+      "id": "DB-002",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.265374,
+        50.91919
+      ],
+      "demand": {
+        "weightKg": 132,
+        "volumeLiters": 1020
+      }
+    },
+    {
+      "id": "DB-003",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.260367,
+        50.929428
+      ],
+      "demand": {
+        "weightKg": 144,
+        "volumeLiters": 1120
+      }
+    },
+    {
+      "id": "DB-004",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.278693,
+        50.94445
+      ],
+      "demand": {
+        "weightKg": 168,
+        "volumeLiters": 1200
+      }
+    },
+    {
+      "id": "DB-005",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.28264,
+        50.95565
+      ],
+      "demand": {
+        "weightKg": 200,
+        "volumeLiters": 1600
+      }
+    },
+    {
+      "id": "DB-006",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.299037,
+        50.957896
+      ],
+      "demand": {
+        "weightKg": 96,
+        "volumeLiters": 720
+      }
+    },
+    {
+      "id": "DB-007",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.217151,
+        50.911322
+      ],
+      "demand": {
+        "weightKg": 132,
+        "volumeLiters": 1020
+      }
+    },
+    {
+      "id": "DB-008",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.198456,
+        50.922238
+      ],
+      "demand": {
+        "weightKg": 144,
+        "volumeLiters": 1120
+      }
+    },
+    {
+      "id": "DB-009",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.231013,
+        50.910455
+      ],
+      "demand": {
+        "weightKg": 168,
+        "volumeLiters": 1200
+      }
+    },
+    {
+      "id": "DB-010",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.197764,
+        50.925351
+      ],
+      "demand": {
+        "weightKg": 200,
+        "volumeLiters": 1600
+      }
+    },
+    {
+      "id": "DB-011",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.235822,
+        50.891201
+      ],
+      "demand": {
+        "weightKg": 96,
+        "volumeLiters": 720
+      }
+    },
+    {
+      "id": "DB-012",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.245347,
+        50.885319
+      ],
+      "demand": {
+        "weightKg": 80,
+        "volumeLiters": 600
+      }
+    },
+    {
+      "id": "DB-013",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.11214,
+        50.94739
+      ],
+      "demand": {
+        "weightKg": 144,
+        "volumeLiters": 1120
+      }
+    },
+    {
+      "id": "DB-014",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.11073,
+        50.938013
+      ],
+      "demand": {
+        "weightKg": 168,
+        "volumeLiters": 1200
+      }
+    },
+    {
+      "id": "DB-015",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.121102,
+        50.963155
+      ],
+      "demand": {
+        "weightKg": 200,
+        "volumeLiters": 1600
+      }
+    },
+    {
+      "id": "DB-016",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.116762,
+        50.920527
+      ],
+      "demand": {
+        "weightKg": 96,
+        "volumeLiters": 720
+      }
+    },
+    {
+      "id": "DB-017",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.104506,
+        50.997493
+      ],
+      "demand": {
+        "weightKg": 80,
+        "volumeLiters": 600
+      }
+    },
+    {
+      "id": "DB-018",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.103095,
+        50.947194
+      ],
+      "demand": {
+        "weightKg": 132,
+        "volumeLiters": 1020
+      }
+    },
+    {
+      "id": "DB-019",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.324819,
+        51.00181
+      ],
+      "demand": {
+        "weightKg": 168,
+        "volumeLiters": 1200
+      }
+    },
+    {
+      "id": "DB-020",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.313675,
+        51.013499
+      ],
+      "demand": {
+        "weightKg": 200,
+        "volumeLiters": 1600
+      }
+    },
+    {
+      "id": "DB-021",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.406958,
+        50.993173
+      ],
+      "demand": {
+        "weightKg": 96,
+        "volumeLiters": 720
+      }
+    },
+    {
+      "id": "DB-022",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.325659,
+        50.996885
+      ],
+      "demand": {
+        "weightKg": 80,
+        "volumeLiters": 600
+      }
+    },
+    {
+      "id": "DB-023",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.27511,
+        50.992444
+      ],
+      "demand": {
+        "weightKg": 132,
+        "volumeLiters": 1020
+      }
+    },
+    {
+      "id": "DB-024",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.201835,
+        50.982754
+      ],
+      "demand": {
+        "weightKg": 144,
+        "volumeLiters": 1120
+      }
+    },
+    {
+      "id": "DB-025",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.436173,
+        50.884804
+      ],
+      "demand": {
+        "weightKg": 200,
+        "volumeLiters": 1600
+      }
+    },
+    {
+      "id": "DB-026",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.400015,
+        50.866753
+      ],
+      "demand": {
+        "weightKg": 96,
+        "volumeLiters": 720
+      }
+    },
+    {
+      "id": "DB-027",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.444881,
+        50.866021
+      ],
+      "demand": {
+        "weightKg": 80,
+        "volumeLiters": 600
+      }
+    },
+    {
+      "id": "DB-028",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.347488,
+        50.874688
+      ],
+      "demand": {
+        "weightKg": 132,
+        "volumeLiters": 1020
+      }
+    },
+    {
+      "id": "DB-029",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.373209,
+        50.908905
+      ],
+      "demand": {
+        "weightKg": 144,
+        "volumeLiters": 1120
+      }
+    },
+    {
+      "id": "DB-030",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.359082,
+        50.934826
+      ],
+      "demand": {
+        "weightKg": 168,
+        "volumeLiters": 1200
+      }
+    },
+    {
+      "id": "DB-031",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.279658,
+        50.808148
+      ],
+      "demand": {
+        "weightKg": 96,
+        "volumeLiters": 720
+      }
+    },
+    {
+      "id": "DB-032",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.285586,
+        50.820779
+      ],
+      "demand": {
+        "weightKg": 80,
+        "volumeLiters": 600
+      }
+    },
+    {
+      "id": "DB-033",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.279401,
+        50.835209
+      ],
+      "demand": {
+        "weightKg": 132,
+        "volumeLiters": 1020
+      }
+    },
+    {
+      "id": "DB-034",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.270282,
+        50.858957
+      ],
+      "demand": {
+        "weightKg": 144,
+        "volumeLiters": 1120
+      }
+    },
+    {
+      "id": "DB-035",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.299534,
+        50.848488
+      ],
+      "demand": {
+        "weightKg": 168,
+        "volumeLiters": 1200
+      }
+    },
+    {
+      "id": "DB-036",
+      "pickup": [
+        3.257941,
+        50.910813
+      ],
+      "delivery": [
+        3.313125,
+        50.856354
+      ],
+      "demand": {
+        "weightKg": 200,
+        "volumeLiters": 1600
+      }
+    },
+    {
+      "id": "DB-037",
+      "pickup": [
+        3.252948,
+        50.929575
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 64,
+        "volumeLiters": 600
+      }
+    },
+    {
+      "id": "DB-038",
+      "pickup": [
+        3.265374,
+        50.91919
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 40,
+        "volumeLiters": 320
+      }
+    },
+    {
+      "id": "DB-039",
+      "pickup": [
+        3.260367,
+        50.929428
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 132,
+        "volumeLiters": 1200
+      }
+    },
+    {
+      "id": "DB-040",
+      "pickup": [
+        3.278693,
+        50.94445
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 72,
+        "volumeLiters": 680
+      }
+    },
+    {
+      "id": "DB-041",
+      "pickup": [
+        3.217151,
+        50.911322
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 40,
+        "volumeLiters": 320
+      }
+    },
+    {
+      "id": "DB-042",
+      "pickup": [
+        3.198456,
+        50.922238
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 132,
+        "volumeLiters": 1200
+      }
+    },
+    {
+      "id": "DB-043",
+      "pickup": [
+        3.231013,
+        50.910455
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 72,
+        "volumeLiters": 680
+      }
+    },
+    {
+      "id": "DB-044",
+      "pickup": [
+        3.197764,
+        50.925351
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 64,
+        "volumeLiters": 600
+      }
+    },
+    {
+      "id": "DB-045",
+      "pickup": [
+        3.11214,
+        50.94739
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 132,
+        "volumeLiters": 1200
+      }
+    },
+    {
+      "id": "DB-046",
+      "pickup": [
+        3.11073,
+        50.938013
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 72,
+        "volumeLiters": 680
+      }
+    },
+    {
+      "id": "DB-047",
+      "pickup": [
+        3.121102,
+        50.963155
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 64,
+        "volumeLiters": 600
+      }
+    },
+    {
+      "id": "DB-048",
+      "pickup": [
+        3.116762,
+        50.920527
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 40,
+        "volumeLiters": 320
+      }
+    },
+    {
+      "id": "DB-049",
+      "pickup": [
+        3.324819,
+        51.00181
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 72,
+        "volumeLiters": 680
+      }
+    },
+    {
+      "id": "DB-050",
+      "pickup": [
+        3.313675,
+        51.013499
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 64,
+        "volumeLiters": 600
+      }
+    },
+    {
+      "id": "DB-051",
+      "pickup": [
+        3.406958,
+        50.993173
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 40,
+        "volumeLiters": 320
+      }
+    },
+    {
+      "id": "DB-052",
+      "pickup": [
+        3.325659,
+        50.996885
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 132,
+        "volumeLiters": 1200
+      }
+    },
+    {
+      "id": "DB-053",
+      "pickup": [
+        3.436173,
+        50.884804
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 64,
+        "volumeLiters": 600
+      }
+    },
+    {
+      "id": "DB-054",
+      "pickup": [
+        3.400015,
+        50.866753
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 40,
+        "volumeLiters": 320
+      }
+    },
+    {
+      "id": "DB-055",
+      "pickup": [
+        3.444881,
+        50.866021
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 132,
+        "volumeLiters": 1200
+      }
+    },
+    {
+      "id": "DB-056",
+      "pickup": [
+        3.347488,
+        50.874688
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 72,
+        "volumeLiters": 680
+      }
+    },
+    {
+      "id": "DB-057",
+      "pickup": [
+        3.279658,
+        50.808148
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 40,
+        "volumeLiters": 320
+      }
+    },
+    {
+      "id": "DB-058",
+      "pickup": [
+        3.285586,
+        50.820779
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 132,
+        "volumeLiters": 1200
+      }
+    },
+    {
+      "id": "DB-059",
+      "pickup": [
+        3.279401,
+        50.835209
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 72,
+        "volumeLiters": 680
+      }
+    },
+    {
+      "id": "DB-060",
+      "pickup": [
+        3.270282,
+        50.858957
+      ],
+      "delivery": [
+        3.257941,
+        50.910813
+      ],
+      "demand": {
+        "weightKg": 64,
+        "volumeLiters": 600
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "BUS-01",
+      "driverId": "CH-01",
+      "start": [
+        3.257941,
+        50.910813
+      ],
+      "end": [
+        3.257941,
+        50.910813
+      ],
+      "capacity": {
+        "weightKg": 900,
+        "volumeLiters": 10000
+      }
+    },
+    {
+      "id": "BUS-02",
+      "driverId": "CH-02",
+      "start": [
+        3.257941,
+        50.910813
+      ],
+      "end": [
+        3.257941,
+        50.910813
+      ],
+      "capacity": {
+        "weightKg": 900,
+        "volumeLiters": 10000
+      }
+    },
+    {
+      "id": "BUS-03",
+      "driverId": "CH-03",
+      "start": [
+        3.257941,
+        50.910813
+      ],
+      "end": [
+        3.257941,
+        50.910813
+      ],
+      "capacity": {
+        "weightKg": 1000,
+        "volumeLiters": 11000
+      }
+    },
+    {
+      "id": "BUS-04",
+      "driverId": "CH-04",
+      "start": [
+        3.257941,
+        50.910813
+      ],
+      "end": [
+        3.257941,
+        50.910813
+      ],
+      "capacity": {
+        "weightKg": 1000,
+        "volumeLiters": 11000
+      }
+    },
+    {
+      "id": "BUS-05",
+      "driverId": "CH-05",
+      "start": [
+        3.257941,
+        50.910813
+      ],
+      "end": [
+        3.257941,
+        50.910813
+      ],
+      "capacity": {
+        "weightKg": 1200,
+        "volumeLiters": 12000
+      }
+    },
+    {
+      "id": "BUS-06",
+      "driverId": "CH-06",
+      "start": [
+        3.257941,
+        50.910813
+      ],
+      "end": [
+        3.257941,
+        50.910813
+      ],
+      "capacity": {
+        "weightKg": 1200,
+        "volumeLiters": 12000
+      }
+    }
+  ],
+  "demo": {
+    "fictional": true,
+    "depot": {
+      "name": "Depot Ingelmunster",
+      "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+      "countryCode": "BE",
+      "coordinates": {
+        "lng": 3.257941,
+        "lat": 50.910813
+      }
+    },
+    "places": [
+      {
+        "name": "Garage De Horizon",
+        "address": "Bruggestraat 182, 8770 Ingelmunster",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.252948,
+          "lat": 50.929575
+        }
+      },
+      {
+        "name": "Autohuis Veldzicht",
+        "address": "Oostrozebekestraat 173, 8770 Ingelmunster",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.265374,
+          "lat": 50.91919
+        }
+      },
+      {
+        "name": "Bandendienst Hazelaar",
+        "address": "Meulebekestraat 87, 8770 Ingelmunster",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.260367,
+          "lat": 50.929428
+        }
+      },
+      {
+        "name": "Garage Ter Linden",
+        "address": "Ingelmunstersteenweg 13, 8760 Meulebeke",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.278693,
+          "lat": 50.94445
+        }
+      },
+      {
+        "name": "Autocenter De Molen",
+        "address": "Pittemstraat 85, 8760 Meulebeke",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.28264,
+          "lat": 50.95565
+        }
+      },
+      {
+        "name": "Garage Vijfwegen",
+        "address": "Tieltstraat 132, 8760 Meulebeke",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.299037,
+          "lat": 50.957896
+        }
+      },
+      {
+        "name": "Garage Kastanje",
+        "address": "Kortrijksestraat 173, 8870 Izegem",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.217151,
+          "lat": 50.911322
+        }
+      },
+      {
+        "name": "Autohuis Korenveld",
+        "address": "Roeselaarsestraat 338, 8870 Izegem",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.198456,
+          "lat": 50.922238
+        }
+      },
+      {
+        "name": "Bandencenter Westhoek",
+        "address": "Lendeleedsestraat 124, 8870 Izegem",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.231013,
+          "lat": 50.910455
+        }
+      },
+      {
+        "name": "Garage De Wissel",
+        "address": "Prins Albertlaan 61, 8870 Izegem",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.197764,
+          "lat": 50.925351
+        }
+      },
+      {
+        "name": "Autoatelier De Brug",
+        "address": "Izegemsestraat 55, 8860 Lendelede",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.235822,
+          "lat": 50.891201
+        }
+      },
+      {
+        "name": "Garage Lindenhof",
+        "address": "Stationsstraat 52, 8860 Lendelede",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.245347,
+          "lat": 50.885319
+        }
+      },
+      {
+        "name": "Autocenter Mandel",
+        "address": "Diksmuidsesteenweg 212, 8800 Roeselare",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.11214,
+          "lat": 50.94739
+        }
+      },
+      {
+        "name": "Garage Dennendael",
+        "address": "Iepersestraat 298, 8800 Roeselare",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.11073,
+          "lat": 50.938013
+        }
+      },
+      {
+        "name": "Bandendienst Noordring",
+        "address": "Brugsesteenweg 272, 8800 Roeselare",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.121102,
+          "lat": 50.963155
+        }
+      },
+      {
+        "name": "Autoatelier De Zwaan",
+        "address": "Meensesteenweg 420, 8800 Roeselare",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.116762,
+          "lat": 50.920527
+        }
+      },
+      {
+        "name": "Garage Groeneweg",
+        "address": "Stationsstraat 83, 8830 Hooglede",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.104506,
+          "lat": 50.997493
+        }
+      },
+      {
+        "name": "Autohuis Het Kompas",
+        "address": "Oostnieuwkerksesteenweg 73, 8800 Roeselare",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.103095,
+          "lat": 50.947194
+        }
+      },
+      {
+        "name": "Garage Akkerzicht",
+        "address": "Bruggestraat 45, 8700 Tielt",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.324819,
+          "lat": 51.00181
+        }
+      },
+      {
+        "name": "Autocenter De Linde",
+        "address": "Wingensesteenweg 92, 8700 Tielt",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.313675,
+          "lat": 51.013499
+        }
+      },
+      {
+        "name": "Garage De Meander",
+        "address": "Deinsesteenweg 174, 8700 Tielt",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.406958,
+          "lat": 50.993173
+        }
+      },
+      {
+        "name": "Bandendienst Tieltse Poort",
+        "address": "Kortrijkstraat 81, 8700 Tielt",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.325659,
+          "lat": 50.996885
+        }
+      },
+      {
+        "name": "Autoatelier Zilverberk",
+        "address": "Tieltstraat 107, 8740 Pittem",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.27511,
+          "lat": 50.992444
+        }
+      },
+      {
+        "name": "Garage Oostveld",
+        "address": "Stationsstraat 108, 8850 Ardooie",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.201835,
+          "lat": 50.982754
+        }
+      },
+      {
+        "name": "Garage Leiepoort",
+        "address": "Holstraat 53, 8790 Waregem",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.436173,
+          "lat": 50.884804
+        }
+      },
+      {
+        "name": "Autohuis De Velden",
+        "address": "Deerlijkseweg 163, 8790 Waregem",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.400015,
+          "lat": 50.866753
+        }
+      },
+      {
+        "name": "Bandencenter Zonnedal",
+        "address": "Anzegemseweg 28, 8790 Waregem",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.444881,
+          "lat": 50.866021
+        }
+      },
+      {
+        "name": "Garage Rivierzicht",
+        "address": "Kortrijkseweg 219, 8791 Beveren",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.347488,
+          "lat": 50.874688
+        }
+      },
+      {
+        "name": "Autoatelier Het Spoor",
+        "address": "Rijksweg 231, 8710 Wielsbeke",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.373209,
+          "lat": 50.908905
+        }
+      },
+      {
+        "name": "Garage Hazenhof",
+        "address": "Dentergemstraat 78, 8780 Oostrozebeke",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.359082,
+          "lat": 50.934826
+        }
+      },
+      {
+        "name": "Autocenter Zuidpoort",
+        "address": "Doorniksesteenweg 113, 8500 Kortrijk",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.279658,
+          "lat": 50.808148
+        }
+      },
+      {
+        "name": "Garage De Esdoorn",
+        "address": "Oudenaardsesteenweg 187, 8500 Kortrijk",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.285586,
+          "lat": 50.820779
+        }
+      },
+      {
+        "name": "Bandendienst Leiebocht",
+        "address": "Gentsesteenweg 107, 8500 Kortrijk",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.279401,
+          "lat": 50.835209
+        }
+      },
+      {
+        "name": "Autohuis De Valk",
+        "address": "Brugsesteenweg 249, 8520 Kuurne",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.270282,
+          "lat": 50.858957
+        }
+      },
+      {
+        "name": "Garage Elzenbroek",
+        "address": "Kortrijksesteenweg 152, 8530 Harelbeke",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.299534,
+          "lat": 50.848488
+        }
+      },
+      {
+        "name": "Autoatelier Kanaalzicht",
+        "address": "Stationsstraat 13, 8530 Harelbeke",
+        "countryCode": "BE",
+        "coordinates": {
+          "lng": 3.313125,
+          "lat": 50.856354
+        }
+      }
+    ],
+    "orders": [
+      {
+        "id": "DB-001",
+        "reference": "Garage De Horizon · levering",
+        "goods": "Zomerbanden 205/55 R16",
+        "packages": 8,
+        "weightKg": 80,
+        "volumeM3": 0.6,
+        "note": "Aanmelden bij de werkplaatsreceptie.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Garage De Horizon",
+          "address": "Bruggestraat 182, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.252948,
+            "lat": 50.929575
+          }
+        }
+      },
+      {
+        "id": "DB-002",
+        "reference": "Autohuis Veldzicht · levering",
+        "goods": "Winterbanden 225/45 R17",
+        "packages": 12,
+        "weightKg": 132,
+        "volumeM3": 1.02,
+        "note": "Lossen aan de zijpoort.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Autohuis Veldzicht",
+          "address": "Oostrozebekestraat 173, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.265374,
+            "lat": 50.91919
+          }
+        }
+      },
+      {
+        "id": "DB-003",
+        "reference": "Bandendienst Hazelaar · levering",
+        "goods": "Allseasonbanden 195/65 R15",
+        "packages": 16,
+        "weightKg": 144,
+        "volumeM3": 1.12,
+        "note": "Banden per set van vier bij elkaar houden.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Bandendienst Hazelaar",
+          "address": "Meulebekestraat 87, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.260367,
+            "lat": 50.929428
+          }
+        }
+      },
+      {
+        "id": "DB-004",
+        "reference": "Garage Ter Linden · levering",
+        "goods": "Bestelwagenbanden 215/65 R16C",
+        "packages": 12,
+        "weightKg": 168,
+        "volumeM3": 1.2,
+        "note": null,
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Garage Ter Linden",
+          "address": "Ingelmunstersteenweg 13, 8760 Meulebeke",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.278693,
+            "lat": 50.94445
+          }
+        }
+      },
+      {
+        "id": "DB-005",
+        "reference": "Autocenter De Molen · levering",
+        "goods": "Winterbanden 205/60 R16",
+        "packages": 20,
+        "weightKg": 200,
+        "volumeM3": 1.6,
+        "note": "Pakbon afgeven aan de balie.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Autocenter De Molen",
+          "address": "Pittemstraat 85, 8760 Meulebeke",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.28264,
+            "lat": 50.95565
+          }
+        }
+      },
+      {
+        "id": "DB-006",
+        "reference": "Garage Vijfwegen · levering",
+        "goods": "Zomerbanden 225/40 R18",
+        "packages": 8,
+        "weightKg": 96,
+        "volumeM3": 0.72,
+        "note": null,
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Garage Vijfwegen",
+          "address": "Tieltstraat 132, 8760 Meulebeke",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.299037,
+            "lat": 50.957896
+          }
+        }
+      },
+      {
+        "id": "DB-007",
+        "reference": "Garage Kastanje · levering",
+        "goods": "Winterbanden 225/45 R17",
+        "packages": 12,
+        "weightKg": 132,
+        "volumeM3": 1.02,
+        "note": "Lossen aan de zijpoort.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Garage Kastanje",
+          "address": "Kortrijksestraat 173, 8870 Izegem",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.217151,
+            "lat": 50.911322
+          }
+        }
+      },
+      {
+        "id": "DB-008",
+        "reference": "Autohuis Korenveld · levering",
+        "goods": "Allseasonbanden 195/65 R15",
+        "packages": 16,
+        "weightKg": 144,
+        "volumeM3": 1.12,
+        "note": "Banden per set van vier bij elkaar houden.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Autohuis Korenveld",
+          "address": "Roeselaarsestraat 338, 8870 Izegem",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.198456,
+            "lat": 50.922238
+          }
+        }
+      },
+      {
+        "id": "DB-009",
+        "reference": "Bandencenter Westhoek · levering",
+        "goods": "Bestelwagenbanden 215/65 R16C",
+        "packages": 12,
+        "weightKg": 168,
+        "volumeM3": 1.2,
+        "note": null,
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Bandencenter Westhoek",
+          "address": "Lendeleedsestraat 124, 8870 Izegem",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.231013,
+            "lat": 50.910455
+          }
+        }
+      },
+      {
+        "id": "DB-010",
+        "reference": "Garage De Wissel · levering",
+        "goods": "Winterbanden 205/60 R16",
+        "packages": 20,
+        "weightKg": 200,
+        "volumeM3": 1.6,
+        "note": "Pakbon afgeven aan de balie.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Garage De Wissel",
+          "address": "Prins Albertlaan 61, 8870 Izegem",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.197764,
+            "lat": 50.925351
+          }
+        }
+      },
+      {
+        "id": "DB-011",
+        "reference": "Autoatelier De Brug · levering",
+        "goods": "Zomerbanden 225/40 R18",
+        "packages": 8,
+        "weightKg": 96,
+        "volumeM3": 0.72,
+        "note": null,
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Autoatelier De Brug",
+          "address": "Izegemsestraat 55, 8860 Lendelede",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.235822,
+            "lat": 50.891201
+          }
+        }
+      },
+      {
+        "id": "DB-012",
+        "reference": "Garage Lindenhof · levering",
+        "goods": "Zomerbanden 205/55 R16",
+        "packages": 8,
+        "weightKg": 80,
+        "volumeM3": 0.6,
+        "note": "Aanmelden bij de werkplaatsreceptie.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Garage Lindenhof",
+          "address": "Stationsstraat 52, 8860 Lendelede",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.245347,
+            "lat": 50.885319
+          }
+        }
+      },
+      {
+        "id": "DB-013",
+        "reference": "Autocenter Mandel · levering",
+        "goods": "Allseasonbanden 195/65 R15",
+        "packages": 16,
+        "weightKg": 144,
+        "volumeM3": 1.12,
+        "note": "Banden per set van vier bij elkaar houden.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Autocenter Mandel",
+          "address": "Diksmuidsesteenweg 212, 8800 Roeselare",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.11214,
+            "lat": 50.94739
+          }
+        }
+      },
+      {
+        "id": "DB-014",
+        "reference": "Garage Dennendael · levering",
+        "goods": "Bestelwagenbanden 215/65 R16C",
+        "packages": 12,
+        "weightKg": 168,
+        "volumeM3": 1.2,
+        "note": null,
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Garage Dennendael",
+          "address": "Iepersestraat 298, 8800 Roeselare",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.11073,
+            "lat": 50.938013
+          }
+        }
+      },
+      {
+        "id": "DB-015",
+        "reference": "Bandendienst Noordring · levering",
+        "goods": "Winterbanden 205/60 R16",
+        "packages": 20,
+        "weightKg": 200,
+        "volumeM3": 1.6,
+        "note": "Pakbon afgeven aan de balie.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Bandendienst Noordring",
+          "address": "Brugsesteenweg 272, 8800 Roeselare",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.121102,
+            "lat": 50.963155
+          }
+        }
+      },
+      {
+        "id": "DB-016",
+        "reference": "Autoatelier De Zwaan · levering",
+        "goods": "Zomerbanden 225/40 R18",
+        "packages": 8,
+        "weightKg": 96,
+        "volumeM3": 0.72,
+        "note": null,
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Autoatelier De Zwaan",
+          "address": "Meensesteenweg 420, 8800 Roeselare",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.116762,
+            "lat": 50.920527
+          }
+        }
+      },
+      {
+        "id": "DB-017",
+        "reference": "Garage Groeneweg · levering",
+        "goods": "Zomerbanden 205/55 R16",
+        "packages": 8,
+        "weightKg": 80,
+        "volumeM3": 0.6,
+        "note": "Aanmelden bij de werkplaatsreceptie.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Garage Groeneweg",
+          "address": "Stationsstraat 83, 8830 Hooglede",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.104506,
+            "lat": 50.997493
+          }
+        }
+      },
+      {
+        "id": "DB-018",
+        "reference": "Autohuis Het Kompas · levering",
+        "goods": "Winterbanden 225/45 R17",
+        "packages": 12,
+        "weightKg": 132,
+        "volumeM3": 1.02,
+        "note": "Lossen aan de zijpoort.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Autohuis Het Kompas",
+          "address": "Oostnieuwkerksesteenweg 73, 8800 Roeselare",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.103095,
+            "lat": 50.947194
+          }
+        }
+      },
+      {
+        "id": "DB-019",
+        "reference": "Garage Akkerzicht · levering",
+        "goods": "Bestelwagenbanden 215/65 R16C",
+        "packages": 12,
+        "weightKg": 168,
+        "volumeM3": 1.2,
+        "note": null,
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Garage Akkerzicht",
+          "address": "Bruggestraat 45, 8700 Tielt",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.324819,
+            "lat": 51.00181
+          }
+        }
+      },
+      {
+        "id": "DB-020",
+        "reference": "Autocenter De Linde · levering",
+        "goods": "Winterbanden 205/60 R16",
+        "packages": 20,
+        "weightKg": 200,
+        "volumeM3": 1.6,
+        "note": "Pakbon afgeven aan de balie.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Autocenter De Linde",
+          "address": "Wingensesteenweg 92, 8700 Tielt",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.313675,
+            "lat": 51.013499
+          }
+        }
+      },
+      {
+        "id": "DB-021",
+        "reference": "Garage De Meander · levering",
+        "goods": "Zomerbanden 225/40 R18",
+        "packages": 8,
+        "weightKg": 96,
+        "volumeM3": 0.72,
+        "note": null,
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Garage De Meander",
+          "address": "Deinsesteenweg 174, 8700 Tielt",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.406958,
+            "lat": 50.993173
+          }
+        }
+      },
+      {
+        "id": "DB-022",
+        "reference": "Bandendienst Tieltse Poort · levering",
+        "goods": "Zomerbanden 205/55 R16",
+        "packages": 8,
+        "weightKg": 80,
+        "volumeM3": 0.6,
+        "note": "Aanmelden bij de werkplaatsreceptie.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Bandendienst Tieltse Poort",
+          "address": "Kortrijkstraat 81, 8700 Tielt",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.325659,
+            "lat": 50.996885
+          }
+        }
+      },
+      {
+        "id": "DB-023",
+        "reference": "Autoatelier Zilverberk · levering",
+        "goods": "Winterbanden 225/45 R17",
+        "packages": 12,
+        "weightKg": 132,
+        "volumeM3": 1.02,
+        "note": "Lossen aan de zijpoort.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Autoatelier Zilverberk",
+          "address": "Tieltstraat 107, 8740 Pittem",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.27511,
+            "lat": 50.992444
+          }
+        }
+      },
+      {
+        "id": "DB-024",
+        "reference": "Garage Oostveld · levering",
+        "goods": "Allseasonbanden 195/65 R15",
+        "packages": 16,
+        "weightKg": 144,
+        "volumeM3": 1.12,
+        "note": "Banden per set van vier bij elkaar houden.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Garage Oostveld",
+          "address": "Stationsstraat 108, 8850 Ardooie",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.201835,
+            "lat": 50.982754
+          }
+        }
+      },
+      {
+        "id": "DB-025",
+        "reference": "Garage Leiepoort · levering",
+        "goods": "Winterbanden 205/60 R16",
+        "packages": 20,
+        "weightKg": 200,
+        "volumeM3": 1.6,
+        "note": "Pakbon afgeven aan de balie.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Garage Leiepoort",
+          "address": "Holstraat 53, 8790 Waregem",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.436173,
+            "lat": 50.884804
+          }
+        }
+      },
+      {
+        "id": "DB-026",
+        "reference": "Autohuis De Velden · levering",
+        "goods": "Zomerbanden 225/40 R18",
+        "packages": 8,
+        "weightKg": 96,
+        "volumeM3": 0.72,
+        "note": null,
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Autohuis De Velden",
+          "address": "Deerlijkseweg 163, 8790 Waregem",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.400015,
+            "lat": 50.866753
+          }
+        }
+      },
+      {
+        "id": "DB-027",
+        "reference": "Bandencenter Zonnedal · levering",
+        "goods": "Zomerbanden 205/55 R16",
+        "packages": 8,
+        "weightKg": 80,
+        "volumeM3": 0.6,
+        "note": "Aanmelden bij de werkplaatsreceptie.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Bandencenter Zonnedal",
+          "address": "Anzegemseweg 28, 8790 Waregem",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.444881,
+            "lat": 50.866021
+          }
+        }
+      },
+      {
+        "id": "DB-028",
+        "reference": "Garage Rivierzicht · levering",
+        "goods": "Winterbanden 225/45 R17",
+        "packages": 12,
+        "weightKg": 132,
+        "volumeM3": 1.02,
+        "note": "Lossen aan de zijpoort.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Garage Rivierzicht",
+          "address": "Kortrijkseweg 219, 8791 Beveren",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.347488,
+            "lat": 50.874688
+          }
+        }
+      },
+      {
+        "id": "DB-029",
+        "reference": "Autoatelier Het Spoor · levering",
+        "goods": "Allseasonbanden 195/65 R15",
+        "packages": 16,
+        "weightKg": 144,
+        "volumeM3": 1.12,
+        "note": "Banden per set van vier bij elkaar houden.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Autoatelier Het Spoor",
+          "address": "Rijksweg 231, 8710 Wielsbeke",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.373209,
+            "lat": 50.908905
+          }
+        }
+      },
+      {
+        "id": "DB-030",
+        "reference": "Garage Hazenhof · levering",
+        "goods": "Bestelwagenbanden 215/65 R16C",
+        "packages": 12,
+        "weightKg": 168,
+        "volumeM3": 1.2,
+        "note": null,
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Garage Hazenhof",
+          "address": "Dentergemstraat 78, 8780 Oostrozebeke",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.359082,
+            "lat": 50.934826
+          }
+        }
+      },
+      {
+        "id": "DB-031",
+        "reference": "Autocenter Zuidpoort · levering",
+        "goods": "Zomerbanden 225/40 R18",
+        "packages": 8,
+        "weightKg": 96,
+        "volumeM3": 0.72,
+        "note": null,
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Autocenter Zuidpoort",
+          "address": "Doorniksesteenweg 113, 8500 Kortrijk",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.279658,
+            "lat": 50.808148
+          }
+        }
+      },
+      {
+        "id": "DB-032",
+        "reference": "Garage De Esdoorn · levering",
+        "goods": "Zomerbanden 205/55 R16",
+        "packages": 8,
+        "weightKg": 80,
+        "volumeM3": 0.6,
+        "note": "Aanmelden bij de werkplaatsreceptie.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Garage De Esdoorn",
+          "address": "Oudenaardsesteenweg 187, 8500 Kortrijk",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.285586,
+            "lat": 50.820779
+          }
+        }
+      },
+      {
+        "id": "DB-033",
+        "reference": "Bandendienst Leiebocht · levering",
+        "goods": "Winterbanden 225/45 R17",
+        "packages": 12,
+        "weightKg": 132,
+        "volumeM3": 1.02,
+        "note": "Lossen aan de zijpoort.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Bandendienst Leiebocht",
+          "address": "Gentsesteenweg 107, 8500 Kortrijk",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.279401,
+            "lat": 50.835209
+          }
+        }
+      },
+      {
+        "id": "DB-034",
+        "reference": "Autohuis De Valk · levering",
+        "goods": "Allseasonbanden 195/65 R15",
+        "packages": 16,
+        "weightKg": 144,
+        "volumeM3": 1.12,
+        "note": "Banden per set van vier bij elkaar houden.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Autohuis De Valk",
+          "address": "Brugsesteenweg 249, 8520 Kuurne",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.270282,
+            "lat": 50.858957
+          }
+        }
+      },
+      {
+        "id": "DB-035",
+        "reference": "Garage Elzenbroek · levering",
+        "goods": "Bestelwagenbanden 215/65 R16C",
+        "packages": 12,
+        "weightKg": 168,
+        "volumeM3": 1.2,
+        "note": null,
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Garage Elzenbroek",
+          "address": "Kortrijksesteenweg 152, 8530 Harelbeke",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.299534,
+            "lat": 50.848488
+          }
+        }
+      },
+      {
+        "id": "DB-036",
+        "reference": "Autoatelier Kanaalzicht · levering",
+        "goods": "Winterbanden 205/60 R16",
+        "packages": 20,
+        "weightKg": 200,
+        "volumeM3": 1.6,
+        "note": "Pakbon afgeven aan de balie.",
+        "pickup": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        },
+        "delivery": {
+          "name": "Autoatelier Kanaalzicht",
+          "address": "Stationsstraat 13, 8530 Harelbeke",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.313125,
+            "lat": 50.856354
+          }
+        }
+      },
+      {
+        "id": "DB-037",
+        "reference": "Garage De Horizon · retour",
+        "goods": "Gebruikte personenwagenbanden",
+        "packages": 8,
+        "weightKg": 64,
+        "volumeM3": 0.6,
+        "note": "Retour ligt klaar in het bandenrek.",
+        "pickup": {
+          "name": "Garage De Horizon",
+          "address": "Bruggestraat 182, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.252948,
+            "lat": 50.929575
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-038",
+        "reference": "Autohuis Veldzicht · retour",
+        "goods": "Retour winterbanden 205/55 R16",
+        "packages": 4,
+        "weightKg": 40,
+        "volumeM3": 0.32,
+        "note": "Controleer vier stuks bij het laden.",
+        "pickup": {
+          "name": "Autohuis Veldzicht",
+          "address": "Oostrozebekestraat 173, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.265374,
+            "lat": 50.91919
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-039",
+        "reference": "Bandendienst Hazelaar · retour",
+        "goods": "Karkassen bestelwagenbanden",
+        "packages": 12,
+        "weightKg": 132,
+        "volumeM3": 1.2,
+        "note": "Karkassen staan apart voor afhaling.",
+        "pickup": {
+          "name": "Bandendienst Hazelaar",
+          "address": "Meulebekestraat 87, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.260367,
+            "lat": 50.929428
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-040",
+        "reference": "Garage Ter Linden · retour",
+        "goods": "Gebruikte allseasonbanden",
+        "packages": 8,
+        "weightKg": 72,
+        "volumeM3": 0.68,
+        "note": "Afhaling combineren met de levering.",
+        "pickup": {
+          "name": "Garage Ter Linden",
+          "address": "Ingelmunstersteenweg 13, 8760 Meulebeke",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.278693,
+            "lat": 50.94445
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-041",
+        "reference": "Garage Kastanje · retour",
+        "goods": "Retour winterbanden 205/55 R16",
+        "packages": 4,
+        "weightKg": 40,
+        "volumeM3": 0.32,
+        "note": "Controleer vier stuks bij het laden.",
+        "pickup": {
+          "name": "Garage Kastanje",
+          "address": "Kortrijksestraat 173, 8870 Izegem",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.217151,
+            "lat": 50.911322
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-042",
+        "reference": "Autohuis Korenveld · retour",
+        "goods": "Karkassen bestelwagenbanden",
+        "packages": 12,
+        "weightKg": 132,
+        "volumeM3": 1.2,
+        "note": "Karkassen staan apart voor afhaling.",
+        "pickup": {
+          "name": "Autohuis Korenveld",
+          "address": "Roeselaarsestraat 338, 8870 Izegem",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.198456,
+            "lat": 50.922238
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-043",
+        "reference": "Bandencenter Westhoek · retour",
+        "goods": "Gebruikte allseasonbanden",
+        "packages": 8,
+        "weightKg": 72,
+        "volumeM3": 0.68,
+        "note": "Afhaling combineren met de levering.",
+        "pickup": {
+          "name": "Bandencenter Westhoek",
+          "address": "Lendeleedsestraat 124, 8870 Izegem",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.231013,
+            "lat": 50.910455
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-044",
+        "reference": "Garage De Wissel · retour",
+        "goods": "Gebruikte personenwagenbanden",
+        "packages": 8,
+        "weightKg": 64,
+        "volumeM3": 0.6,
+        "note": "Retour ligt klaar in het bandenrek.",
+        "pickup": {
+          "name": "Garage De Wissel",
+          "address": "Prins Albertlaan 61, 8870 Izegem",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.197764,
+            "lat": 50.925351
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-045",
+        "reference": "Autocenter Mandel · retour",
+        "goods": "Karkassen bestelwagenbanden",
+        "packages": 12,
+        "weightKg": 132,
+        "volumeM3": 1.2,
+        "note": "Karkassen staan apart voor afhaling.",
+        "pickup": {
+          "name": "Autocenter Mandel",
+          "address": "Diksmuidsesteenweg 212, 8800 Roeselare",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.11214,
+            "lat": 50.94739
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-046",
+        "reference": "Garage Dennendael · retour",
+        "goods": "Gebruikte allseasonbanden",
+        "packages": 8,
+        "weightKg": 72,
+        "volumeM3": 0.68,
+        "note": "Afhaling combineren met de levering.",
+        "pickup": {
+          "name": "Garage Dennendael",
+          "address": "Iepersestraat 298, 8800 Roeselare",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.11073,
+            "lat": 50.938013
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-047",
+        "reference": "Bandendienst Noordring · retour",
+        "goods": "Gebruikte personenwagenbanden",
+        "packages": 8,
+        "weightKg": 64,
+        "volumeM3": 0.6,
+        "note": "Retour ligt klaar in het bandenrek.",
+        "pickup": {
+          "name": "Bandendienst Noordring",
+          "address": "Brugsesteenweg 272, 8800 Roeselare",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.121102,
+            "lat": 50.963155
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-048",
+        "reference": "Autoatelier De Zwaan · retour",
+        "goods": "Retour winterbanden 205/55 R16",
+        "packages": 4,
+        "weightKg": 40,
+        "volumeM3": 0.32,
+        "note": "Controleer vier stuks bij het laden.",
+        "pickup": {
+          "name": "Autoatelier De Zwaan",
+          "address": "Meensesteenweg 420, 8800 Roeselare",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.116762,
+            "lat": 50.920527
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-049",
+        "reference": "Garage Akkerzicht · retour",
+        "goods": "Gebruikte allseasonbanden",
+        "packages": 8,
+        "weightKg": 72,
+        "volumeM3": 0.68,
+        "note": "Afhaling combineren met de levering.",
+        "pickup": {
+          "name": "Garage Akkerzicht",
+          "address": "Bruggestraat 45, 8700 Tielt",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.324819,
+            "lat": 51.00181
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-050",
+        "reference": "Autocenter De Linde · retour",
+        "goods": "Gebruikte personenwagenbanden",
+        "packages": 8,
+        "weightKg": 64,
+        "volumeM3": 0.6,
+        "note": "Retour ligt klaar in het bandenrek.",
+        "pickup": {
+          "name": "Autocenter De Linde",
+          "address": "Wingensesteenweg 92, 8700 Tielt",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.313675,
+            "lat": 51.013499
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-051",
+        "reference": "Garage De Meander · retour",
+        "goods": "Retour winterbanden 205/55 R16",
+        "packages": 4,
+        "weightKg": 40,
+        "volumeM3": 0.32,
+        "note": "Controleer vier stuks bij het laden.",
+        "pickup": {
+          "name": "Garage De Meander",
+          "address": "Deinsesteenweg 174, 8700 Tielt",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.406958,
+            "lat": 50.993173
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-052",
+        "reference": "Bandendienst Tieltse Poort · retour",
+        "goods": "Karkassen bestelwagenbanden",
+        "packages": 12,
+        "weightKg": 132,
+        "volumeM3": 1.2,
+        "note": "Karkassen staan apart voor afhaling.",
+        "pickup": {
+          "name": "Bandendienst Tieltse Poort",
+          "address": "Kortrijkstraat 81, 8700 Tielt",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.325659,
+            "lat": 50.996885
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-053",
+        "reference": "Garage Leiepoort · retour",
+        "goods": "Gebruikte personenwagenbanden",
+        "packages": 8,
+        "weightKg": 64,
+        "volumeM3": 0.6,
+        "note": "Retour ligt klaar in het bandenrek.",
+        "pickup": {
+          "name": "Garage Leiepoort",
+          "address": "Holstraat 53, 8790 Waregem",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.436173,
+            "lat": 50.884804
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-054",
+        "reference": "Autohuis De Velden · retour",
+        "goods": "Retour winterbanden 205/55 R16",
+        "packages": 4,
+        "weightKg": 40,
+        "volumeM3": 0.32,
+        "note": "Controleer vier stuks bij het laden.",
+        "pickup": {
+          "name": "Autohuis De Velden",
+          "address": "Deerlijkseweg 163, 8790 Waregem",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.400015,
+            "lat": 50.866753
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-055",
+        "reference": "Bandencenter Zonnedal · retour",
+        "goods": "Karkassen bestelwagenbanden",
+        "packages": 12,
+        "weightKg": 132,
+        "volumeM3": 1.2,
+        "note": "Karkassen staan apart voor afhaling.",
+        "pickup": {
+          "name": "Bandencenter Zonnedal",
+          "address": "Anzegemseweg 28, 8790 Waregem",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.444881,
+            "lat": 50.866021
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-056",
+        "reference": "Garage Rivierzicht · retour",
+        "goods": "Gebruikte allseasonbanden",
+        "packages": 8,
+        "weightKg": 72,
+        "volumeM3": 0.68,
+        "note": "Afhaling combineren met de levering.",
+        "pickup": {
+          "name": "Garage Rivierzicht",
+          "address": "Kortrijkseweg 219, 8791 Beveren",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.347488,
+            "lat": 50.874688
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-057",
+        "reference": "Autocenter Zuidpoort · retour",
+        "goods": "Retour winterbanden 205/55 R16",
+        "packages": 4,
+        "weightKg": 40,
+        "volumeM3": 0.32,
+        "note": "Controleer vier stuks bij het laden.",
+        "pickup": {
+          "name": "Autocenter Zuidpoort",
+          "address": "Doorniksesteenweg 113, 8500 Kortrijk",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.279658,
+            "lat": 50.808148
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-058",
+        "reference": "Garage De Esdoorn · retour",
+        "goods": "Karkassen bestelwagenbanden",
+        "packages": 12,
+        "weightKg": 132,
+        "volumeM3": 1.2,
+        "note": "Karkassen staan apart voor afhaling.",
+        "pickup": {
+          "name": "Garage De Esdoorn",
+          "address": "Oudenaardsesteenweg 187, 8500 Kortrijk",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.285586,
+            "lat": 50.820779
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-059",
+        "reference": "Bandendienst Leiebocht · retour",
+        "goods": "Gebruikte allseasonbanden",
+        "packages": 8,
+        "weightKg": 72,
+        "volumeM3": 0.68,
+        "note": "Afhaling combineren met de levering.",
+        "pickup": {
+          "name": "Bandendienst Leiebocht",
+          "address": "Gentsesteenweg 107, 8500 Kortrijk",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.279401,
+            "lat": 50.835209
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      },
+      {
+        "id": "DB-060",
+        "reference": "Autohuis De Valk · retour",
+        "goods": "Gebruikte personenwagenbanden",
+        "packages": 8,
+        "weightKg": 64,
+        "volumeM3": 0.6,
+        "note": "Retour ligt klaar in het bandenrek.",
+        "pickup": {
+          "name": "Autohuis De Valk",
+          "address": "Brugsesteenweg 249, 8520 Kuurne",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.270282,
+            "lat": 50.858957
+          }
+        },
+        "delivery": {
+          "name": "Depot Ingelmunster",
+          "address": "Kortrijkstraat 44, 8770 Ingelmunster",
+          "countryCode": "BE",
+          "coordinates": {
+            "lng": 3.257941,
+            "lat": 50.910813
+          }
+        }
+      }
+    ],
+    "addressSource": "BeSt Address / FOD BOSA / CC BY 4.0; real addresses, fictional customers without association to these locations",
+    "addressVerifiedOn": "2026-10-08"
+  }
+}

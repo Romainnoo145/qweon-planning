@@ -1,0 +1,33 @@
+# Zonder slash: ook een symlink (geen map voor git) wordt genegeerd.
+node_modules
+.venv
+dist/
+__pycache__/
+.pytest_cache/
+*.pyc
+.expo/
+apps/driver/android/
+apps/driver/ios/
+apps/driver/expo-env.d.ts
+*.keystore
+*.jks
+.gg/screenshots/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.env*
+data/
+scripts/fleetbase-seed.state.json*
+!.env.example
+
+.superpowers/
+# Overdracht voor de demo: bevat demowachtwoorden, blijft lokaal.
+/HANDOFF.md
+/fleetbase/
+mobile/navigator-app/
+/legacy/
+
+# E2E-resultaten (Playwright)
+/test-results/
+/playwright-report/
+.vercel

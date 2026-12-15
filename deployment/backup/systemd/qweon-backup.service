@@ -1,0 +1,21 @@
+# Dagelijkse back-up van de Qweon-database (taak 15). Installatie: zie deployment/backup/RUNBOOK.md.
+# Het omgevingsbestand staat buiten git en is alleen leesbaar voor root (chmod 600).
+[Unit]
+Description=Qweon database-back-up (pg_dump naar restic)
+Wants=network-online.target
+After=network-online.target docker.service
+OnFailure=qweon-backup-failed@%n.service
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/qweon/backup.env
+ExecStart=/opt/qweon/deployment/backup/qweon-backup.sh
+# Beperkingen: het script leest alleen het wachtwoordbestand en schrijft alleen naar /tmp.
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+NoNewPrivileges=true
+ReadWritePaths=/var/cache/restic
+Environment=RESTIC_CACHE_DIR=/var/cache/restic
+Nice=10
+IOSchedulingClass=idle

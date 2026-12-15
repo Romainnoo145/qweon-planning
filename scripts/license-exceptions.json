@@ -1,0 +1,158 @@
+[
+  {
+    "ecosystem": "npm",
+    "name": "@fontsource-variable/schibsted-grotesk",
+    "version": "5.3.0",
+    "reason": "Lettertype Schibsted Grotesk (SIL OFL 1.1): meeleveren in software is toegestaan; licentie en copyright staan in NOTICE."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "caniuse-lite",
+    "version": "1.0.30001812",
+    "reason": "Browserdata (CC-BY-4.0) voor browserslist in Babel, alleen tijdens het bouwen; komt niet in de app terecht."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss",
+    "version": "1.30.1",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss",
+    "version": "1.32.0",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-android-arm64",
+    "version": "1.32.0",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-darwin-arm64",
+    "version": "1.30.1",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-darwin-arm64",
+    "version": "1.32.0",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-darwin-x64",
+    "version": "1.30.1",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-darwin-x64",
+    "version": "1.32.0",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-freebsd-x64",
+    "version": "1.30.1",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-freebsd-x64",
+    "version": "1.32.0",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-linux-arm-gnueabihf",
+    "version": "1.30.1",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-linux-arm-gnueabihf",
+    "version": "1.32.0",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-linux-arm64-gnu",
+    "version": "1.30.1",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-linux-arm64-gnu",
+    "version": "1.32.0",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-linux-arm64-musl",
+    "version": "1.30.1",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-linux-arm64-musl",
+    "version": "1.32.0",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-linux-x64-gnu",
+    "version": "1.30.1",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-linux-x64-gnu",
+    "version": "1.32.0",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-linux-x64-musl",
+    "version": "1.30.1",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-linux-x64-musl",
+    "version": "1.32.0",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-win32-arm64-msvc",
+    "version": "1.30.1",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-win32-arm64-msvc",
+    "version": "1.32.0",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-win32-x64-msvc",
+    "version": "1.30.1",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "npm",
+    "name": "lightningcss-win32-x64-msvc",
+    "version": "1.32.0",
+    "reason": "CSS-compiler van Tailwind v4 (MPL-2.0), alleen tijdens het bouwen door Metro/Uniwind gebruikt; komt niet in de app terecht en wordt niet aangepast (MPL geldt per bestand). Zelfde compiler als de web-app, daar als dev-afhankelijkheid."
+  },
+  {
+    "ecosystem": "pypi",
+    "name": "pillow",
+    "version": "12.3.0",
+    "reason": "MIT-CMU is de permissieve MIT-variant van Pillow; geïnstalleerde LICENSE gecontroleerd. Nodig om profielfoto’s te valideren, metadata te verwijderen en klein als WebP op te slaan. Copyright en licentietekst blijven in de pakketdistributie behouden."
+  }
+]

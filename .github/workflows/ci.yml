@@ -1,0 +1,120 @@
+# CI van Qweon (taak 13). Draait op iedere push en pull request:
+#   checks: licenties, opmaak, lint, typecheck (web, app, e2e), unit-tests (web, app, plandienst,
+#           API met Postgres), migratiecontrole en geheimenscan;
+#   e2e:    de hele hoofdstroom tegen een echte stack (Postgres, OSRM, VROOM, API, plandienst, web).
+# Alle acties zijn vastgezet op een commit-hash; de workflow mag alleen de code lezen.
+name: ci
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  NODE_VERSION: '24.19.0'
+  PYTHON_VERSION: '3.12'
+  # npm 11: npm 10.9 loopt op deze workspace vast (zie masterprompt).
+  NPM_VERSION: '11.6.2'
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: npm 11
+        run: npm install --global npm@${{ env.NPM_VERSION }}
+      - name: Afhankelijkheden
+        run: |
+          npm ci --no-audit --no-fund
+          npm ci --no-audit --no-fund --prefix apps/driver
+          npm run api:setup
+      - name: Licenties
+        run: npm run license-check && npm run test:license-check
+      - name: Opmaak
+        run: npm run format:check
+      - name: Lint
+        run: npm run lint
+      - name: Typecheck
+        run: npm run typecheck && npm run typecheck:driver && npm run typecheck:e2e
+      - name: Tests web
+        run: npm run test:web
+      - name: Tests chauffeursapp
+        run: npm run test:driver
+      - name: Tests plandienst
+        run: node --test services/qweon-planner/tests/*.test.mjs
+      - name: Postgres
+        run: npm run dev:prepare && npm run dev:db
+      - name: Tests API
+        run: npm run test:api
+      - name: Migratiecontrole
+        run: npm run api:migrate && npm run api:check
+      # Zelfde gitleaks-versie als lokaal; de download wordt met de gepubliceerde checksum gecontroleerd.
+      - name: Geheimenscan
+        env:
+          GITLEAKS_VERSION: 8.30.1
+          GITLEAKS_SHA256: 551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb
+        run: |
+          curl -sSfL -o gitleaks.tar.gz "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          echo "${GITLEAKS_SHA256}  gitleaks.tar.gz" | sha256sum --check --strict
+          tar -xzf gitleaks.tar.gz gitleaks
+          ./gitleaks git --no-banner --redact --log-opts="${{ github.event.before && github.event.before != '0000000000000000000000000000000000000000' && format('{0}..{1}', github.event.before, github.sha) || github.sha }}"
+
+  e2e:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: npm 11
+        run: npm install --global npm@${{ env.NPM_VERSION }}
+      - name: Afhankelijkheden
+        run: |
+          npm ci --no-audit --no-fund
+          npm run api:setup
+          npx playwright install --with-deps chromium
+      # Het OSRM-extract (Utrecht) is groot en verandert niet per commit: per maand gecachet.
+      - name: Maand
+        id: month
+        run: echo "value=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@5a3ec84eff668545956fd18022155c47e93e2684 # v4.2.3
+        with:
+          path: data/osrm
+          key: osrm-utrecht-${{ steps.month.outputs.value }}-${{ hashFiles('scripts/osrm-prepare.mjs', 'deployment/dev/compose.yaml') }}
+      - name: Routes voorbereiden (OSRM)
+        run: npm run dev:routing:prepare
+      - name: Postgres, OSRM en VROOM
+        run: npm run dev:prepare && npm run dev:db && npm run dev:routing
+      - name: End-to-end
+        run: npm run test:e2e
+        env:
+          CI: 'true'
+      - name: Playwright-rapport bij een fout
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: playwright-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 14

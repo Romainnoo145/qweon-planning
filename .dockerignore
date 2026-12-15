@@ -1,0 +1,17 @@
+**
+!package.json
+!package-lock.json
+!apps/
+!apps/web/
+!apps/web/package.json
+!services/
+!services/qweon-planner/
+!services/qweon-planner/package.json
+!services/qweon-planner/src/
+!services/qweon-planner/src/**
+!deployment/
+!deployment/app/
+!deployment/app/*/
+!deployment/app/*/Dockerfile
+!deployment/app/vroom/vroom.yml
+!Dockerfile.vercel

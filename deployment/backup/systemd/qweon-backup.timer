@@ -1,0 +1,12 @@
+# Elke nacht om 02:30 (servertijd), met tot 15 minuten spreiding; een gemiste run (server uit)
+# wordt bij het opstarten ingehaald.
+[Unit]
+Description=Dagelijkse Qweon-back-up
+
+[Timer]
+OnCalendar=*-*-* 02:30:00
+RandomizedDelaySec=15min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

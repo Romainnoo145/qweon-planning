@@ -1,0 +1,9 @@
+# Melding als de back-up faalt: stuurt een bericht naar de ingestelde webhook (bijvoorbeeld een
+# teamkanaal of een statusdienst). QWEON_ALERT_WEBHOOK staat in /etc/qweon/backup.env.
+[Unit]
+Description=Melding: %i is mislukt
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/qweon/backup.env
+ExecStart=/bin/sh -c 'test -n "$QWEON_ALERT_WEBHOOK" && curl -fsS -m 20 -H "Content-Type: application/json" -d "{\"text\":\"Qweon: %i is mislukt op $(hostname). Zie journalctl -u %i.\"}" "$QWEON_ALERT_WEBHOOK"'

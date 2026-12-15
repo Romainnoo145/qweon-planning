@@ -1,0 +1,55 @@
+# Wekelijkse hersteloefening van de back-upscripts (taak 15): back-up met restic, herstel naar een
+# aparte database en controle (rij van vóór de back-up terug, rij van erna afwezig, aantallen en
+# migratieversie gelijk). Draait ook bij wijzigingen aan de scripts. Test de scripts, niet de
+# productie-back-ups: die oefening staat in deployment/backup/RUNBOOK.md (elk kwartaal).
+name: backup-drill
+
+on:
+  schedule:
+    - cron: '17 4 * * 1'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'deployment/backup/**'
+      - 'apps/api/migrations/**'
+      - '.github/workflows/backup-drill.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  drill:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      RESTIC_VERSION: 0.18.1
+      RESTIC_SHA256: 680838f19d67151adba227e1570cdd8af12c19cf1735783ed1ba928bc41f363d
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '24.19.0'
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.12'
+      - name: restic
+        run: |
+          curl -sSfL -o restic.bz2 "https://github.com/restic/restic/releases/download/v${RESTIC_VERSION}/restic_${RESTIC_VERSION}_linux_amd64.bz2"
+          echo "${RESTIC_SHA256}  restic.bz2" | sha256sum --check --strict
+          bunzip2 restic.bz2 && chmod +x restic && sudo mv restic /usr/local/bin/restic
+          restic version
+      - name: Postgres met de huidige migraties
+        run: |
+          npm run dev:prepare
+          npm run dev:db
+          npm run api:setup
+          npm run api:migrate
+      - name: Hersteloefening
+        run: |
+          install -d -m 700 "$RUNNER_TEMP/backup"
+          head -c 32 /dev/urandom | base64 > "$RUNNER_TEMP/backup/password"
+          RESTIC_REPOSITORY="$RUNNER_TEMP/backup/repo" \
+          RESTIC_PASSWORD_FILE="$RUNNER_TEMP/backup/password" \
+          QWEON_DB_CONTAINER=qweon-dev-postgres-1 \
+          QWEON_DB_NAME=qweon \
+          deployment/backup/qweon-restore-drill.sh

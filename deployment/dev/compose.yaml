@@ -1,0 +1,75 @@
+# Lokale ontwikkelomgeving voor de nieuwe Qweon-stack (niet voor productie).
+# Voorbereiden:  npm run dev:prepare   (maakt data/dev/*.env met willekeurige wachtwoorden)
+# Starten:       npm run dev:db
+#
+# Plandienst (profiel `routing`, start niet mee met dev:db):
+#   npm run dev:routing:prepare   downloadt het Geofabrik-extract naar data/osrm/ (md5-gecontroleerd)
+#                                 en draait osrm-extract/-partition/-customize (MLD, car.lua)
+#   npm run dev:routing           start osrm (127.0.0.1:5001) en vroom (127.0.0.1:3301)
+# Standaard dataset is Utrecht; een andere regio: OSRM_DATASET=<naam> (zie scripts/osrm-prepare.mjs).
+# Maandelijkse verversing: `npm run dev:routing:prepare` opnieuw draaien (haalt alleen een nieuw
+# extract op als de md5 veranderd is) en daarna osrm herstarten:
+#   docker compose -f deployment/dev/compose.yaml --profile routing restart osrm
+name: qweon-dev
+
+services:
+  postgres:
+    image: postgres:17-alpine@sha256:b0f9560a2de083e2cc7382e75f808c7381a32852a7ec49117deedb300e552b24
+    env_file: ../../data/dev/postgres.env
+    ports:
+      - '127.0.0.1:5436:5432'
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U "$${POSTGRES_USER}" -d "$${POSTGRES_DB}"']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  osrm:
+    image: ghcr.io/project-osrm/osrm-backend@sha256:729461bcc9ae9e6aafa92c0f93db9b060a32e85d5e72092c01ae4a4a9f1eb564 # v6.0.0
+    profiles: [routing]
+    command: ['osrm-routed', '--algorithm', 'mld', '--max-table-size', '220', '--max-viaroute-size', '220', '/data/${OSRM_DATASET:-utrecht}.osrm']
+    ports:
+      - '127.0.0.1:5001:5000'
+    volumes:
+      - ../../data/osrm:/data:ro
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'wget',
+          '-q',
+          '-O',
+          '/dev/null',
+          'http://127.0.0.1:5000/nearest/v1/driving/${OSRM_HEALTH_POINT:-5.1214,52.0907}',
+        ]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+      start_period: 30s
+    restart: unless-stopped
+
+  vroom:
+    image: ghcr.io/vroom-project/vroom-docker@sha256:247d5683d6745c755d718a156d16b16aac80baccc276a003a68b986c13883b08 # v1.15.0
+    profiles: [routing]
+    environment:
+      VROOM_ROUTER: osrm
+    ports:
+      - '127.0.0.1:3301:3000'
+    volumes:
+      - ./vroom/config.yml:/conf/config.yml:ro
+    depends_on:
+      osrm:
+        condition: service_healthy
+    healthcheck:
+      test: ['CMD', 'curl', '--fail', '-s', '-o', '/dev/null', 'http://127.0.0.1:3000/health']
+      interval: 10s
+      timeout: 3s
+      retries: 10
+      start_period: 10s
+    restart: unless-stopped
+
+volumes:
+  postgres:

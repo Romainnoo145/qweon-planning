@@ -1,0 +1,124 @@
+Qweon
+=====
+
+Dit bestand vermeldt code van derden die in Qweon is overgenomen of aangepast,
+met de bijbehorende licentie en bronvermelding (verplicht voor o.a. Apache-2.0).
+
+Qweon zelf valt onder de MIT-licentie (LICENSE). Voor de MIT-bronnen hieronder geldt dezelfde
+licentietekst, met hun eigen copyrightregel. De volledige tekst van de Apache-2.0-licentie staat
+in LICENSES/Apache-2.0.txt.
+
+Overgenomen of nagebouwde code
+------------------------------
+
+- Bron: shadcn-ui/ui, apps/v4/registry/new-york-v4/blocks/login-02
+  Licentie: MIT, copyright (c) 2023 shadcn
+  In Qweon: apps/web/src/features/auth/AuthLayout.tsx (opbouw split-login), aangepast: ja
+
+- Bron: shadcn-ui/ui, apps/v4/registry/new-york-v4/ui/{button,input,label,dialog,sheet,popover,
+  tooltip,dropdown-menu,tabs,table,badge,skeleton,empty,calendar,sonner,select,switch,
+  textarea}.tsx en apps/v4/lib/utils.ts
+  Licentie: MIT, copyright (c) 2023 shadcn
+  In Qweon: apps/web/src/components/ui/*.tsx en apps/web/src/lib/utils.ts, aangepast: ja
+  (Qweon-tokens, Nederlandse labels; bron staat bovenaan elk bestand)
+
+- Bron: TailAdmin/free-nextjs-admin-dashboard: src/app/globals.css (grijsschaal, schaduwen,
+  tekstmaten), src/layout/AppSidebar.tsx, common/{ComponentCard,PageBreadCrumb,ChartTab}.tsx,
+  ui/{button/Button,badge/Badge,modal/index,alert/Alert,avatar/AvatarText,dropdown/*}.tsx,
+  form/{input/InputField,Select,switch/Switch}.tsx, tables/BasicTableOne.tsx,
+  ecommerce/RecentOrders.tsx, header/UserDropdown.tsx
+  Licentie: MIT, copyright (c) 2025 TailAdmin
+  In Qweon: apps/web/src/styles/index.css (thema), components/ui/* (vorm van knoppen, velden,
+  tabel, tabs, badges, menu's, dialoog), components/{ComponentCard,PageHeader,Avatars}.tsx,
+  app/AppNav.tsx en de lijsten in features/*; aangepast: ja (Qweon-kleuren getint naar groen,
+  lime als merkkleur, Schibsted Grotesk, hogere contrasten; bron staat bovenaan elk bestand)
+
+- Bron: TailAdmin/free-react-tailwind-admin-dashboard, public/images/user/user-{01,05,08,09,16,
+  17,25,26,28,29,32}.jpg (voorbeeldfoto's)
+  Licentie: MIT, copyright (c) 2025 TailAdmin
+  In Qweon: apps/web/public/demo-avatars/*, alleen getoond in de demo (npm run demo): in de
+  webapp via VITE_QWEON_DEMO_PHOTOS, in de chauffeursapp via EXPO_PUBLIC_QWEON_DEMO_PHOTOS (de app
+  laadt ze van de demo-webserver); aangepast: nee
+
+- Bron: traccar/traccar-web, src/main/MainPage.jsx en src/common/components/BottomMenu.jsx
+  Licentie: Apache-2.0, copyright Anton Tananaev
+  In Qweon: apps/web/src/pages/DagplanningPage.tsx (kaart vult vlak, zwevend paneel) en
+  apps/web/src/app/AppNav.tsx (onderbalk op mobiel), aangepast: ja (idee en opbouw, geen
+  letterlijke code; MUI vervangen door Tailwind)
+
+- Bron: obytes/react-native-template-obytes (app.config.ts, env.ts, babel.config.js,
+  jest.config.js)
+  Licentie: MIT, copyright (c) 2021 Obytes
+  In Qweon: apps/driver/{app.config.ts,env.js,babel.config.js,jest.config.js}, aangepast: ja
+  (ingekort; alleen Android; https verplicht buiten de laptop)
+
+- Bron: heroui-inc/heroui-native@122f63db, example/metro.config.js, example/global.css,
+  example/src/app/_layout.tsx en src/styles/variables.css
+  Licentie: Apache-2.0, copyright HeroUI (https://github.com/heroui-inc)
+  In Qweon: apps/driver/{metro.config.js,global.css,src/app/_layout.tsx}, aangepast: ja
+  (Qweon-kleuren en -letter in de HeroUI-variabelen, alleen licht thema)
+
+- Bron: maplibre/maplibre-react-native@ec8a903c, examples/shared/src/examples (opbouw
+  GeoJSONSource met lagen)
+  Licentie: MIT, copyright (c) 2022 MapLibre contributors, (c) 2015-2020 Mapbox
+  In Qweon: apps/driver/src/features/map/TripMap.tsx, aangepast: ja
+
+Beeldreferenties (geen code overgenomen)
+----------------------------------------
+
+- Spoke (voorheen Circuit), App Store-schermen: opbouw van de chauffeursapp (kaart met blad,
+  genummerde stops, knoppen Navigeer en Afgeleverd). Alleen bekeken, gesloten bron.
+- Google Maps (Android-app): kleuren en vormen van de chauffeursapp (blauwe route, tussenstops,
+  pilknoppen). Alleen bekeken; geen code, iconen of kaartdata van Google gebruikt. De kaart zelf
+  is OpenStreetMap via OpenFreeMap.
+- RoboNuggets Design (skool.com/robonuggets): Mobbin-voorbeeldpakket (Squarespace Orders voor
+  labels en statussen) en de Brand Color Palettes Toolkit (CC BY 4.0), gebruikt als naslag.
+
+Gebruikte bibliotheken met bronvermelding in de interface
+----------------------------------------------------------
+
+- MapLibre GL JS 6.11.2 (BSD-3-Clause) en MapLibre React Native 11.4.0 (MIT); kaartgegevens
+  (c) OpenStreetMap-bijdragers (ODbL), tegels OpenFreeMap / OpenMapTiles. Bronvermelding staat
+  op elke kaart (web rechtsonder, app via de i-knop rechtsboven).
+- Lucide-iconen via lucide-react en lucide-react-native 1.48.0 (ISC).
+- In de chauffeursapp: HeroUI Native 1.0.10 (Apache-2.0), @gorhom/bottom-sheet 5.2.14 (MIT,
+  (c) 2020 Mo Gorhom) en Uniwind 1.12.0 (MIT).
+
+Patronen uit eerder eigen werk (geen derden)
+--------------------------------------------
+
+- Eerder eigen werk van Klarifai (niet openbaar): wachtwoordhash, access-policy-manifest,
+  rolmodel, statusfilter en zoeken in lijsten, stoplijst met dnd-kit. Als patroon opnieuw
+  geschreven in apps/api/qweon/core/security.py, tools/access_manifest.py, auth en
+  apps/web/src/features/{orders,planning}; geen code overgenomen.
+
+Diensten en images in de uitrol (niet meegeleverd in de broncode)
+-----------------------------------------------------------------
+
+- OSRM (Project-OSRM/osrm-backend 6.0.0), BSD-2-Clause, copyright (c) 2017 Project OSRM
+  contributors; Docker-image vastgezet op digest in deployment/dev/compose.yaml.
+- VROOM (VROOM-Project/vroom 1.15.0), BSD-2-Clause, copyright (c) 2015-2025 Julien Coupey;
+  Docker-image vastgezet op digest in deployment/dev/compose.yaml.
+- PDOK Locatieserver (Kadaster): openbare API voor Nederlandse adressen.
+
+Meegeleverde gegevens
+---------------------
+
+- Bron: BeST Address (FOD BOSA), https://best.pr.fedservices.be/api/opendata/best/v1/belgianAddress/v2
+  Licentie: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  In Qweon: deployment/dev/fixtures/belgie-address-sources.json (selectie van adressen, met
+  verzonnen namen en activiteiten), de coördinaten in deployment/dev/fixtures/belgie-60x6.json
+  en services/qweon-planner/tests/fixtures/best/valid.json (voorbeeldantwoord van de API)
+
+Meegeleverde lettertypen
+------------------------
+
+- Schibsted Grotesk (variabel), via @fontsource-variable/schibsted-grotesk 5.3.0
+  Copyright 2023 The Schibsted-Grotesk Project Authors (https://github.com/schibsted/schibsted-grotesk)
+  Licentie: SIL Open Font License 1.1 (OFL-1.1), https://openfontlicense.org
+  In Qweon: apps/web (web-lettertype, ongewijzigd)
+
+Formaat per vermelding:
+- Bron: <repository>@<commit>, pad(en)
+- Licentie: <SPDX-id>, copyright <houder>
+- In Qweon: <pad(en)>, aangepast: ja/nee

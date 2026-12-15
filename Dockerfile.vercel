@@ -1,0 +1,13 @@
+FROM node:24.21.0-bookworm-slim
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates \
+ && rm -rf /var/lib/apt/lists/*
+WORKDIR /app
+COPY package.json package-lock.json ./
+COPY apps/web/package.json apps/web/package.json
+COPY services/qweon-planner/package.json services/qweon-planner/package.json
+RUN npm ci --ignore-scripts --omit=dev --workspace=@qweon/planner && npm cache clean --force
+COPY services/qweon-planner/src services/qweon-planner/src
+ENV HOST=0.0.0.0 PORT=8080 GEOCODE_CACHE_PATH=/tmp/geocode.sqlite
+USER node
+EXPOSE 8080
+CMD ["node", "services/qweon-planner/src/server.ts"]

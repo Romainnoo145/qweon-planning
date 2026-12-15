@@ -1,0 +1,66 @@
+{
+  "self": "/api/opendata/best/v1/belgianAddress/v2/addresses?streetName=Koningin%20Maria%20Hendrikaplein&houseNumber=1&postCode=9000&embed=true&status=current&page=1",
+  "items": [
+    {
+      "id": "https://data.vlaanderen.be/id/adres/243766/2023-11-01T16:35:01+01:00",
+      "bestidentifier": {
+        "nameSpace": "https://data.vlaanderen.be/id/adres/",
+        "objectIdentifier": "243766",
+        "versionIdentifier": "2023-11-01T16:35:01+01:00"
+      },
+      "hasStreetName": {
+        "id": "https://data.vlaanderen.be/id/straatnaam/70746/2023-11-01T08:30:57+01:00",
+        "href": "/api/opendata/best/v1/belgianAddress/v2/streets/https%3A%2F%2Fdata.vlaanderen.be%2Fid%2Fstraatnaam%2F70746%2F2023-11-01T08%3A30%3A57%2B01%3A00",
+        "name": {
+          "nl": "Koningin Maria Hendrikaplein"
+        },
+        "streetNameType": "streetname"
+      },
+      "hasMunicipality": {
+        "id": "https://data.vlaanderen.be/id/gemeente/44021/2002-08-13T16:33:18+02:00",
+        "href": "/api/opendata/best/v1/belgianAddress/v2/municipalities/https%3A%2F%2Fdata.vlaanderen.be%2Fid%2Fgemeente%2F44021%2F2002-08-13T16%3A33%3A18%2B02%3A00",
+        "nisCode": "44021",
+        "name": {
+          "nl": "Gent",
+          "fr": "Gand",
+          "de": "Gent"
+        }
+      },
+      "hasPostalInfo": {
+        "id": "https://data.vlaanderen.be/id/postinfo/9000/2020-02-10T12:44:14+01:00",
+        "href": "/api/opendata/best/v1/belgianAddress/v2/postalInfos/https%3A%2F%2Fdata.vlaanderen.be%2Fid%2Fpostinfo%2F9000%2F2020-02-10T12%3A44%3A14%2B01%3A00",
+        "postCode": "9000",
+        "name": {
+          "nl": "GENT"
+        }
+      },
+      "hasPartOfMunicipality": {},
+      "houseNumber": "1",
+      "status": "current",
+      "validFrom": "2003-12-07T15:52:59",
+      "beginLifeSpanVersion": "2003-12-07T15:52:59",
+      "addressPosition": {
+        "lambert72": {
+          "x": 103851.18,
+          "y": 191972.3
+        },
+        "lambert08": {
+          "x": 603848.685,
+          "y": 691967.126
+        },
+        "wgs84": {
+          "lat": 51.03609871239374,
+          "long": 3.710822599291759
+        },
+        "positionGeometryMethod": "assignedByAdministrator",
+        "positionSpecification": "parcel"
+      },
+      "isOfficiallyAssigned": true
+    }
+  ],
+  "totalPages": 1,
+  "pageSize": 250,
+  "total": 1,
+  "first": "/api/opendata/best/v1/belgianAddress/v2/addresses?streetName=Koningin%20Maria%20Hendrikaplein&houseNumber=1&postCode=9000&embed=true&status=current&page=1",
+  "last": "/api/opendata/best/v1/belgianAddress/v2/addresses?streetName=Koningin%20Maria%20Hendrikaplein&houseNumber=1&postCode=9000&embed=true&status=current&page=1"
+}

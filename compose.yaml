@@ -1,0 +1,3 @@
+name: qweon-fleetbase
+include:
+  - deployment/fleetbase/compose.yaml

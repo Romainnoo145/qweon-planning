@@ -1,0 +1,232 @@
+@import '@fontsource-variable/schibsted-grotesk';
+@import 'tailwindcss';
+/* Animaties voor de shadcn-componenten (animate-in/out, fade, zoom, slide). */
+@import 'tw-animate-css';
+
+/*
+ * Qweon-thema op TailAdmin-basis (TailAdmin/free-nextjs-admin-dashboard, src/app/globals.css, MIT;
+ * zie NOTICE). Overgenomen: de opbouw van de grijsschaal, schaduwen `theme-*`, tekstmaten `theme-*`,
+ * hoeken (lg 8, xl 12, 2xl 16, 3xl 24). Aangepast:
+ *   - witte werkvlakken op neutrale lichtgrijze achtergronden;
+ *     donkere tekstkleuren behouden hun subtiele merkgroene tint;
+ *   - brand is lime (#9ac221) in plaats van blauw; lime draagt inkt, nooit witte tekst;
+ *   - puur witte kaarten en invoervelden, donkergroen voor de merkidentiteit;
+ *   - letter blijft Schibsted Grotesk.
+ * Contrast op wit: gray-500 5.1 (op gray-100 4.7), gray-700 10.1, gray-800 14.3; veldrand 3.1;
+ * inkt op lime 8.1; badges zie badgeVariants.ts.
+ */
+@theme {
+  --color-white: #ffffff;
+  --color-black: #14201a;
+
+  --color-gray-25: #fcfcfd;
+  --color-gray-50: #f9fafb;
+  --color-gray-100: #f3f4f6;
+  --color-gray-200: #e5e7eb;
+  --color-gray-300: #d1d5db;
+  --color-gray-400: #9da49a;
+  --color-gray-500: #676f63;
+  --color-gray-600: #4e564a;
+  --color-gray-700: #3a4336;
+  --color-gray-800: #242b20;
+  --color-gray-900: #141a11;
+  --color-gray-950: #0e130b;
+
+  --color-brand-25: #f7fdee;
+  --color-brand-50: #effadd;
+  --color-brand-100: #e3f5c2;
+  --color-brand-200: #d1ec9a;
+  --color-brand-300: #bade69;
+  --color-brand-400: #a5cc3e;
+  --color-brand-500: #9ac221;
+  --color-brand-600: #7a9a1a;
+  --color-brand-700: #5d7710;
+  --color-brand-800: #475b10;
+  /* Donkergroen van het hoofdmenu en de actieve tab. Wit erop 13,3:1, limoen (brand-300) 8,7:1. */
+  --color-brand-950: #1d3520;
+
+  /* TailAdmin-waarschuwing (warning-50/500) voor meldingen; icoon warning-700 (5,2:1). */
+  --color-warning-50: #fffaeb;
+  --color-warning-500: #f79009;
+  --color-warning-700: #b54708;
+
+  /*
+   * Vaste kleur per busje (apps/api/qweon/features/fleet/colors.py). Licht getal of icoon erop en
+   * de kleur op de kaart halen allebei ≥ 5:1; allemaal duidelijk anders dan ophalen, afleveren en fout.
+   */
+  --color-van-petrol: #1f5f7a;
+  --color-van-pruim: #7a3f8f;
+  --color-van-bos: #2f6f4a;
+  --color-van-roest: #9a4a24;
+  --color-van-indigo: #3d4fa8;
+  --color-van-oker: #806400;
+  --color-van-framboos: #a8305f;
+  --color-van-teal: #0f6e68;
+  --color-van-leisteen: #4a5566;
+  --color-van-olijf: #56602a;
+
+  /* Nederlandse kentekenplaat: geel en EU-blauw zoals op de weg. Inkt op geel 12:1. */
+  --color-plate-yellow: #f7c600;
+  --color-plate-blue: #003399;
+
+  /* Qweon-namen, verwezen naar de schaal hierboven (bestaande schermen blijven werken). */
+  --color-qw-app: #f3f4f6;
+  --color-qw-canvas: #f9fafb;
+  --color-qw-card: #ffffff;
+  --color-qw-mist: #f9fafb;
+  --color-qw-fill: #f3f4f6;
+  --color-qw-divider: #e5e7eb;
+  --color-qw-timeline: #d1d5db;
+  /* Rand van invoervelden: 3,1:1 (WCAG 1.4.11); TailAdmin gebruikt gray-300 (1,5:1). */
+  --color-qw-line: #8d9389;
+  --color-qw-forest: #14201a;
+  --color-qw-secondary: #676f63;
+  --color-qw-lime: #9ac221;
+  --color-qw-lime-hover: #8ab21a;
+  --color-qw-soft: #effadd;
+  --color-qw-delivery: #e8813a;
+  --color-qw-delivery-ink: #1f1206;
+  --color-qw-delivery-bg: #fff0df;
+  --color-qw-delivery-fg: #854615;
+  --color-qw-attention-bg: #fef0c7;
+  --color-qw-attention-fg: #5c4400;
+  --color-qw-done-bg: #f3f4f6;
+  --color-qw-danger: #b42318;
+  --color-qw-danger-hover: #912018;
+  --color-qw-danger-soft: #fef3f2;
+
+  --font-sans: 'Schibsted Grotesk Variable', 'Schibsted Grotesk', ui-sans-serif, sans-serif;
+
+  /* TailAdmin-tekstmaten. */
+  --text-theme-xl: 20px;
+  --text-theme-xl--line-height: 30px;
+  --text-theme-sm: 14px;
+  --text-theme-sm--line-height: 20px;
+  --text-theme-xs: 12px;
+  --text-theme-xs--line-height: 18px;
+  --text-title-sm: 30px;
+  --text-title-sm--line-height: 38px;
+
+  /*
+   * Qweon-treden, met TailAdmin-maten: paginatitel 20 (text-xl semibold), kaarttitel 18, blok 16,
+   * tekst 14 (text-sm), bijzaken en labels 12 (theme-xs). Invoervelden 16 px onder `md` (iOS-zoom).
+   */
+  --text-qw-display: 20px;
+  --text-qw-display--line-height: 30px;
+  --text-qw-display--font-weight: 600;
+  --text-qw-title: 18px;
+  --text-qw-title--line-height: 28px;
+  --text-qw-title--font-weight: 600;
+  --text-qw-heading: 16px;
+  --text-qw-heading--line-height: 24px;
+  --text-qw-heading--font-weight: 500;
+  --text-qw-body: 14px;
+  --text-qw-body--line-height: 20px;
+  --text-qw-meta: 12px;
+  --text-qw-meta--line-height: 18px;
+  --text-qw-small: 12px;
+  --text-qw-small--line-height: 18px;
+
+  /* TailAdmin-hoeken: bediening lg (8), kaarten 2xl (16), dialogen 3xl (24). */
+  --radius-qw: 8px;
+  --radius-qw-card: 16px;
+  --radius-qw-dialog: 24px;
+
+  /* TailAdmin-schaduwen, met de inkt in plaats van blauwgrijs. */
+  --shadow-theme-xs: 0px 1px 2px 0px rgb(20 26 17 / 0.05);
+  --shadow-theme-sm: 0px 1px 3px 0px rgb(20 26 17 / 0.1), 0px 1px 2px 0px rgb(20 26 17 / 0.06);
+  --shadow-theme-md: 0px 4px 8px -2px rgb(20 26 17 / 0.1), 0px 2px 4px -2px rgb(20 26 17 / 0.06);
+  --shadow-theme-lg: 0px 12px 16px -4px rgb(20 26 17 / 0.08), 0px 4px 6px -2px rgb(20 26 17 / 0.03);
+  --shadow-theme-xl: 0px 20px 24px -4px rgb(20 26 17 / 0.08), 0px 8px 8px -4px rgb(20 26 17 / 0.03);
+  --shadow-qw-pop: var(--shadow-theme-lg);
+  --shadow-qw-float: var(--shadow-theme-xl);
+
+  --ease-qw: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  /* Zoals TailAdmin: standaard randkleur gray-200 in plaats van currentColor. */
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-gray-50);
+    color: var(--color-gray-800);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 20px;
+    /*
+     * Geen tabular-nums op de hele pagina: in Schibsted Grotesk maakt `tnum` ook punt, komma,
+     * dubbele punt en puntkomma even breed als een cijfer. Alleen op kale cijferreeksen.
+     */
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Compacte scrollbalken, met een zichtbare greep en transparante baan. */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #b7bdc4 transparent;
+  }
+
+  @supports selector(::-webkit-scrollbar) {
+    * {
+      scrollbar-width: auto;
+      scrollbar-color: auto;
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-button {
+      display: none;
+    }
+    ::-webkit-scrollbar-track,
+    ::-webkit-scrollbar-corner {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      border-radius: 999px;
+      background: #b7bdc4;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #8c949e;
+    }
+  }
+
+  /* Eén gedeelde focusweergave, alleen bij toetsenbordfocus. */
+  :focus-visible {
+    outline: 2px solid var(--color-qw-forest);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

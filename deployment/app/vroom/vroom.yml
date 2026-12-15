@@ -1,0 +1,22 @@
+cliArgs:
+  geometry: false
+  planmode: false
+  threads: 2
+  explore: 5
+  limit: '1mb'
+  logdir: '/tmp'
+  logsize: '10M'
+  maxlocations: 220
+  maxvehicles: 10
+  override: true
+  path: ''
+  port: 8080
+  router: 'osrm'
+  timeout: 90000
+  baseurl: '/'
+# The planner always provides the matrix. No public routing fallback.
+routingServers:
+  osrm:
+    car:
+      host: '127.0.0.1'
+      port: '9'
